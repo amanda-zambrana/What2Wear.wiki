@@ -1,8 +1,7 @@
 Welcome to the What2Wear wiki!
 
 # Project Overview
-What2Wear is a solution to an age-old adage "Hmm, What do I wear today". It seeks to streamline the users' decision-making process when choosing to select a particular outfit they would like to wear on a given day by making recommendations to the user based on external environmental factors like temperature. 
- >>
+
 ### Project vision
 << replace with a description of the vision of the project >>
 ### Project Scope
