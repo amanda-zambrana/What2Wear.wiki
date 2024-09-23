@@ -36,7 +36,8 @@ this role >>
 this role >>
 ## Project Risks
 * The user experience is very important for an application like What2Wear. We need to ensure that we create a user-friendly UI that is conducive to a pleasant user experience. There is a risk in developing a UI that is too complex, confusing, or messy for users to actually enjoy. We need to put time and care into the UI/UX development to avoid this. 
+* Training a custom AI model for the smart outfit shuffle feature could be time- and resource-intensive, which we are not going to be able to handle during the course of this semester. Instead, we need to start with pre-trained models and gradually fine-tune them with user data. 
+* There is risk with Weather APIs, as they can have downtime, inaccurate data, or limited coverage for certain regions. So, we should use a reliable source like OpenWeatherMap API with fallback options. We should also make sure the communicate to the users if and when there is a time that weather data is unavailable at that moment. 
+* Since we are building a React mobile app, the cross-platform nature of it might lead to inconsistent experiences between iOS and Android users. To avoid this, we need to thoroughly test the app on both platforms, and consider building native features to ensure better performance. 
 ## Assumptions
-<< replace this with a list of any assumptions that you are making about this
-project >>
-
+* 
