@@ -10,6 +10,10 @@
 * **Outfit Matching** - Use pre-trained fashion models from a platform like Hugging Face or OpenAPI for style suggestions
 * **Weather Data Integration** - OpenWeatherMap API or WeatherAPI to fetch real-time local weather data. AI model can use the weather data as input for suggesting temperature- and weather-appropriate clothing. 
 
+## Imaging Tools
+* **Camera / Photo Library Access** - Integrate native camera features to allow users to take pictures of their clothing in the app or upload photos from their library
+* **Image Storage** - Use Cloudinary for storing user-uploaded images of wardrobe items
+
 ## Cloud Infrastructure 
 * **CI/CD** - GitHub Actions for automating build, test, and deployment
 * **Containerization** - Docker to containerize our backend and AI model for easier application deployment
@@ -20,5 +24,8 @@
 ***
 
 ## Future Implementation (Tech Stack for Features to Develop if we Have Time) 
+* **Image Background Removal** - 
+* **Analytics** - Google Analytics or Firebase Analytics for tracking user behaviors and outfit analytics 
+* **Calendar Integration** - 
 * **Cloud Hosting** - AWS or GCP for hosting the backend, database, and AI services
 * **Notifications & Reminders** - OneSignal for cross-platform push notifications
