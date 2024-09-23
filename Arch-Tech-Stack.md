@@ -29,3 +29,4 @@
 * **Calendar Integration** - 
 * **Cloud Hosting** - AWS or GCP for hosting the backend, database, and AI services
 * **Notifications & Reminders** - OneSignal for cross-platform push notifications
+* **Integrated Shopping** - 
