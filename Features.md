@@ -1,5 +1,4 @@
-# Functional Features
-
+# **Functional Features**
 ## Create Account 
 Each user will be first prompted to create an account for the What2Wear app, which will serve as their own personal digital wardrobe -- a place to store their closet inventory digitally to be accessed from anywhere, anytime. 
 
