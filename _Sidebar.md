@@ -4,7 +4,7 @@
 * [Major Features](../wiki/features)
 * [Prototypes](../wiki/prototypes)
 ### Architecture
-* [Solution Overview] (../wiki/solution-overview)
+* [Solution Overview](../wiki/solution-overview)
 * [Technology stack](../wiki/arch-tech-stack)
 * [Architecture Diagrams](../wiki/arch-diagrams)
 * [Automation](../wiki/automation)
