@@ -1,0 +1,23 @@
+# Functional Features
+
+## Create Account 
+Each user will be first prompted to create an account for the What2Wear app, which will serve as their own personal digital wardrobe -- a place to store their closet inventory digitally to be accessed from anywhere, anytime. 
+
+## Image Upload
+Users are able to take images of their clothing and accessories and upload them to the app to be stored in their digital wardrobe. Users can categorize each image by choosing the type of clothing/accessory it is (ie. tee shirt, jacket, shorts, snow boots, etc.). Users can also add the colors of the item they upload as a feature of it to aid them in future interactions with their digital wardrobe. 
+
+## Outfit Shuffle 
+Users can shuffle through their clothes and accessories in each category (ie. tops, bottoms, shoes, accessories, outerwear, etc.) to create outfit combinations. Users have the option to shuffle all categories at once, as well as to lock any one or more category and shuffle the rest, enabling them to further customize the random shuffling. For example, if the user shuffles randomly and sees a shirt that they definitely want to wear, but they don't like the random choice of pants that come up, they can lock the shirt and shuffle the rest! Users can also further filter their randomized outfit shuffling by filtering the shuffle to only shuffle clothing of a certain type (ex: shorts only rather than shorts/pants/sweatpants/etc.) or color. 
+> ## Smart Shuffle 
+> Users can also take advantage of the Smart Shuffle feature, which uses an embedded API to provide artificially-intelligent outfit suggestions to users. The smart shuffle will suggest entire outfits to users based on what it thinks would coordinate well together, as opposed to the typical Outfit Shuffle feature, which simply provides a totally random shuffle of the user's entire digital inventory for each category. This feature is very beneficial for users who really want help coming up with matching outfit combinations. 
+
+## Style Boards
+Users can save the outfits that they design to custom style boards on their account. Style boards are completely custom, so users can choose whether they want to title them "Summer outfits", "Business Casual" or anything they desire! Style boards are the user's way of saving outfit ideas to come back to later or to save outfits they really like to refer back to when they need an idea of what to wear for a certain occasion. 
+
+## Weather Suggestions 
+Users will get suggestions for what to wear on a daily basis based on their local weather. With an embedded WeatherAPI, What2Wear detects severe weather conditions and predictions in order to suggest certain clothing items to users. For instance, if the application detects that it is raining, it will suggest that users wear a jacket and a pair of rain boots. What2Wear will also integrate the current local temperature and weather on the interface, so users can determine what they want to wear on a daily basis by simply viewing the temperature. 
+
+***
+
+# Non-Functional Features 
+
