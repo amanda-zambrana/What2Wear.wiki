@@ -1,5 +1,6 @@
-### Replace this with the project name
+### What2Wear
 * [Project Overview](../wiki)
+* [Project Board](../wiki)
 ### Requirements
 * [Major Features](../wiki/features)
 * [Prototypes](../wiki/prototypes)
