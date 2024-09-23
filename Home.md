@@ -2,10 +2,24 @@
 What2Wear is a mobile application designed to help users manage their clothing inventory and style themselves. What2Wear enables users to create a digital inventory of their physical closet by uploading images of their clothing and accessories to be stored in their personal _digital wardrobe_. What2Wear seeks to aid users in their decision-making process when choosing 'what 2 wear' through its outfit shuffle feature, allowing users to mix and match their clothing inventory to create new outfits. What2Wear also comes with an artificially intelligent smart shuffle that suggests matching outfits for users from their own digital wardrobe, providing a personal stylist on the go! Not only does All of the outfits that a user creates can be saved in their custom _style boards_, where they can store styles they've designed or matched with smart shuffle to view and wear again whenever they want! What2Wear will also give users outfit recommendations based on the environmental factors in their local area, allowing users to get advice on how to dress for the daily weather. 
 
 ### Project vision
-<< replace with a description of the vision of the project >>
+Our vision for What2Wear is that it changes the way users think about fashion. Instead of being a time-consuming and frustrating task, choosing an outfit becomes fun, simple, and convenient with What2Wear! People who struggle to create outfit from their clothing inventory will benefit from the outfit shuffling features of What2Wear, getting help creating those combinations. Also, choosing an outfit is no longer something you have to do at home in your closet, instead, you can browse your wardrobe anywhere, anytime! Users can mix and match their inventory, browse smart shuffle outfit combinations, and receive style suggestions based on weather -- all from anywhere they might be. 
+
+The ultimate vision for What2Wear is of a mobile application providing both free and premium features. The free tier features include clothing/accessory upload, outfit shuffle / smart shuffle, style board creation and organization, weather suggestions, as well as social interaction with other user accounts. In What2Wear social, users can view the wardrobe inventory of their friends and actually create outfit suggestions for them from their own digital closets! 
+The premium tier of What2Wear will include additional features such as outfit analytics (giving users insight into the clothes they wear the most/least), integrated calendar planning (where users can create outfits and choose days ahead of time that they want to wear those outfits, with the option to receive notification reminders that they wanted to wear those outfits), and an integrated shopping feature. 
 ### Project Scope
-<< replace with a description of the project scope - this is what will actually be
-completed this semester >>
+Throughout the course of this semester, we plan to accomplish the creation of a mobile application interface that includes the following major features, developed in the following order according to importance for app functionality: 
+1. Basic application that allows users to create an account 
+2. Users can upload images of their inventory, categorize them, and store them in their digital wardrobe
+3. Enable the outfit shuffle feature (simple outfit shuffle allowing users to randomly mix and match their clothes to create outfits)
+4. Integrate the WeatherAPI to provide daily environmental factors in order to suggest certain clothing type in the case of severe weather conditions 
+5. Enhance the outfit shuffle to include smart shuffle, which uses AI to suggest coordinating/matching entire outfits from the user's personal wardrobe.
+
+If these features are achieved before the duration of the semester is up, we will move on to including more features. Additional features will be developed in the following order: 
+1. Image background removal API, automatically removing backgrounds from all images of clothing and accessories uploaded to a user's digital wardrobe (enhancing application aesthetics) 
+2. Outfit analytics based on outfits stored in user style boards 
+3. Calendar integration for outfit planning 
+4. user interaction features, allowing users to view and interact with one another's digital wardrobes
+5. Integrated shopping / wishlist feature
 ## Roles
 - Project Lead: Amanda
 - Project Manager: Amanda
@@ -21,8 +35,7 @@ this role >>
 - Requirements Engineer: << replace this with first name of person(s) that assume
 this role >>
 ## Project Risks
-<< replace this with a list of any risks that you see to completing the project
-scope >>
+* The user experience is very important for an application like What2Wear. We need to ensure that we create a user-friendly UI that is conducive to a pleasant user experience. There is a risk in developing a UI that is too complex, confusing, or messy for users to actually enjoy. We need to put time and care into the UI/UX development to avoid this. 
 ## Assumptions
 << replace this with a list of any assumptions that you are making about this
 project >>
