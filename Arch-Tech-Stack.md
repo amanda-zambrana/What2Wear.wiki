@@ -30,4 +30,3 @@
 * **Calendar Integration** - integrate Google Calendar API to allow users to schedule and store outfits for specific future dates. It can also be used to sync with users' Google Accounts in order to remind them of what to wear on their Google Calendar App as well. 
 * **Notifications & Reminders** - OneSignal for cross-platform push notifications
 * **Integrated Shopping** - Use Shopify API to let users browse or purchase similar clothing items based on their digital wardrobe inventory. 
-* **Style Assistant** - 
