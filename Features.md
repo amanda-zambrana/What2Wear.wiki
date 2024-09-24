@@ -21,3 +21,17 @@ Users will get suggestions for what to wear on a daily basis based on their loca
 
 # Non-Functional Features 
 
+## Performance 
+* Response time: The app should fetch weather data and provide clothing recommendations within 2-3 seconds. This includes any communication with external weather APIs and any internal processing to generate recommendations based on weather conditions. The app should prioritize delivering information quickly to maintain user engagement, especially during peak usage times, such as mornings when users are checking the weather to plan their outfits.
+* Scalability: As the user base grows, the app should maintain consistent performance. This requires a scalable backend architecture that can handle large numbers of concurrent users without significant delays. To achieve this, technologies like load balancing, server-side caching, and optimized database queries should be used.
+
+##Usability 
+* User-friendly interface: The interface should be designed to minimize the number of steps required for a user to get clothing recommendations. This can include clear icons, intuitive navigation, and quick access to key features such as weather reports, suggestions, and wardrobe customization.
+
+## Reliability 
+* Availability : The app must be available 24/7, as users might need it at any time of the day to plan their outfits. This requires reliable cloud infrastructure, redundancy mechanisms, and failover systems to ensure minimal downtime.
+* Error Handling:The app should handle errors gracefully. For example, if the weather API is down or if there's a network issue, the app should show a user-friendly error message like “Unable to fetch the weather. Please check your internet connection and try again. 
+
+##Security 
+*  Data protection: Any personal data, especially location data used for weather predictions, should be encrypted both in transit (using SSL/TLS) and at rest. The app must comply with privacy regulations like GDPR or CCPA if handling users from relevant regions.
+* Authentication : As the app allows users to create accounts (e.g., to store personalized outfit preferences), secure authentication mechanisms like OAuth 2.0 or Two-Factor Authentication (2FA) should be implemented to protect user accounts. Passwords should be stored securely using hashing algorithms like bcrypt.
