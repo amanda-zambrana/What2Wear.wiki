@@ -1,6 +1,7 @@
 ### What2Wear
 * [Project Overview](../wiki)
-* [Project Board](../wiki)
+* [Project Board](https://github.com/users/amanda-zambrana/projects/2)
+
 ### Requirements
 * [Major Features](../wiki/features)
 * [Prototypes](../wiki/prototypes)
