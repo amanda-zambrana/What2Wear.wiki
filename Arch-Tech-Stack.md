@@ -18,6 +18,7 @@
 ## Cloud Infrastructure 
 * **CI/CD** - GitHub Actions for automating build, test, and deployment
 * **Containerization** - Docker to containerize our backend and AI model for easier application deployment
+* **Cloud Hosting** - AWS or GCP for hosting the backend, database, and AI services
 
 ## User Authorization & Authentication
 * **Auth0 or JWT (JSON Web Tokens)** - for custom setup of authentication in Node.js backend 
@@ -27,7 +28,6 @@
 ## Future Implementation (Tech Stack for Features to Develop if we Have Time) 
 * **Analytics** - Google Analytics or Firebase Analytics for tracking user behaviors and outfit analytics 
 * **Calendar Integration** - integrate Google Calendar API to allow users to schedule and store outfits for specific future dates. It can also be used to sync with users' Google Accounts in order to remind them of what to wear on their Google Calendar App as well. 
-* **Cloud Hosting** - AWS or GCP for hosting the backend, database, and AI services
 * **Notifications & Reminders** - OneSignal for cross-platform push notifications
 * **Integrated Shopping** - Use Shopify API to let users browse or purchase similar clothing items based on their digital wardrobe inventory. 
 * **Style Assistant** - 
