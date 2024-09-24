@@ -10,7 +10,7 @@ The premium tier of What2Wear will include additional features such as outfit an
 Throughout the course of this semester, we plan to accomplish the creation of a mobile application interface that includes the following major features, developed in the following order according to importance for app functionality: 
 1. Basic application that allows users to create an account 
 2. Users can upload images of their inventory, categorize them, and store them in their digital wardrobe
-3. Enable the outfit shuffle feature (simple outfit shuffle allowing users to randomly mix and match their clothes to create outfits)
+3. Enable the outfit shuffle feature (simple outfit shuffle allowing users to randomly mix and match their clothes to create outfits). Enhance the feature to allow users to filter their shuffle (ex: filtering out certain colors or styles of clothing). 
 4. Integrate the WeatherAPI to provide daily environmental factors in order to suggest certain clothing type in the case of severe weather conditions 
 5. Enhance the outfit shuffle to include smart shuffle, which uses AI to suggest coordinating/matching entire outfits from the user's personal wardrobe.
 
