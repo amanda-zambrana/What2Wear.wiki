@@ -26,7 +26,7 @@ VI) **APIs**: What2Wear will integrate three APIs to fulfill our business object
 
 VII) **Security**: Our application will use Auth0 or JWT for user authentication enabling users to create new accounts and login to pre-existing accounts. We are planning to use Auth0/JWT as they can integrate into our backend and offer features like 2-factor authentication which is something we may implement in the future. 
 
-What2Wear will be built on a microservices architecture as our application is designed with a mobile-first approach incorporating an API-driven backend for most of our major features. Furthermore, we plan on using MVC(Model-View-Controller) as our design pattern for our backend, Observer pattern for providing real-time notifications to the user and singleton pattern to simplify our API integrations and have them consistent across global services. We will incorporate more design patterns as we build upon our solution.  
+What2Wear will be built on a microservices architecture as our application is designed with a mobile-first approach incorporating an API-driven backend for most of our major features. Furthermore, we plan on using MVC(Model-View-Controller) as our design pattern for our backend, Observer pattern for providing real-time notifications to the user and singleton pattern to simplify our API integrations and have them consistent across our codebase. We will incorporate more design patterns as we build upon our solution.  
 
 
 
