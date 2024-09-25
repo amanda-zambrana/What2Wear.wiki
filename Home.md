@@ -23,17 +23,12 @@ If these features are achieved before the duration of the semester is up, we wil
 ## Roles
 - Project Lead: Amanda
 - Project Manager: Amanda
-- Architect / Tech lead: << replace this with first name of person(s) that assume
-this role >>
-- Developers: << replace this with first name of person(s) that assume this role >>
-- DevOps / Automation: << replace this with first name of person(s) that assume
-this role >>
-- Test Engineer: << replace this with first name of person(s) that assume this role
->>
-- UX Designer: << replace this with first name of person(s) that assume this role
->>
-- Requirements Engineer: << replace this with first name of person(s) that assume
-this role >>
+- Architect / Tech lead: Amanda, Siddharth
+- Developers: Amanda, Siddharth, Harsha, Meghana, Karthik
+- DevOps / Automation: Siddharth, Karthik, Harsha
+- Test Engineer: Meghana, Siddharth, Harsha
+- UX Designer: Amanda, Meghana, Siddharth
+- Requirements Engineer: Amanda
 ## Project Risks
 * The user experience is very important for an application like What2Wear. We need to ensure that we create a user-friendly UI that is conducive to a pleasant user experience. There is a risk in developing a UI that is too complex, confusing, or messy for users to actually enjoy. We need to put time and care into the UI/UX development to avoid this. 
 * Training a custom AI model for the smart outfit shuffle feature could be time- and resource-intensive, which we are not going to be able to handle during the course of this semester. Instead, we need to start with pre-trained models and gradually fine-tune them with user data. 
