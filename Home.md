@@ -6,7 +6,7 @@ Our vision is that What2Wear changes the way users think about fashion. Instead 
 
 > The ultimate vision for What2Wear is of a mobile application providing both free and premium features. 
 > * The free tier features include clothing/accessory upload, outfit shuffle / smart shuffle, style board creation and organization, weather suggestions, as well as social interaction with other user accounts.
-> * The premium tier of What2Wear will include additional features such as outfit analytics (giving users insight into the clothes they wear the most/least), integrated calendar planning (where users can create outfits and choose days ahead of time that they want to wear those outfits, with the option to receive notification reminders that they wanted to wear those outfits), and an integrated shopping feature. 
+> * The premium tier of What2Wear will include additional features such as outfit analytics, integrated calendar planning, and an integrated shopping feature. 
 
 ### Project Scope
 Throughout the course of this semester, we plan to accomplish the creation of a mobile application interface that includes the following major features, developed in the following order according to importance for app functionality: 
