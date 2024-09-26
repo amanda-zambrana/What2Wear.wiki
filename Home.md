@@ -5,8 +5,9 @@ What2Wear is a mobile app designed to help users manage their wardrobe by enabli
 Our vision is that What2Wear changes the way users think about fashion. Instead of being a time-consuming and frustrating task, choosing an outfit becomes simple, fun, and convenient with What2Wear! Self-styling is no longer something you have to do at home in your closet, instead, you can browse your wardrobe anywhere, anytime! Users can mix and match their inventory, browse smart shuffle outfit combinations, and receive style suggestions based on weather -- all from any location.  
 
 > The ultimate vision for What2Wear is of a mobile application providing both free and premium features. 
-> * The free tier features include clothing/accessory upload, outfit shuffle / smart shuffle, style board creation and organization, weather suggestions, as well as social interaction with other user accounts. In What2Wear social, users can view the wardrobe inventory of their friends and actually create outfit suggestions for them from their own digital closets! 
+> * The free tier features include clothing/accessory upload, outfit shuffle / smart shuffle, style board creation and organization, weather suggestions, as well as social interaction with other user accounts.
 > * The premium tier of What2Wear will include additional features such as outfit analytics (giving users insight into the clothes they wear the most/least), integrated calendar planning (where users can create outfits and choose days ahead of time that they want to wear those outfits, with the option to receive notification reminders that they wanted to wear those outfits), and an integrated shopping feature. 
+
 ### Project Scope
 Throughout the course of this semester, we plan to accomplish the creation of a mobile application interface that includes the following major features, developed in the following order according to importance for app functionality: 
 1. Basic application that allows users to create an account 
