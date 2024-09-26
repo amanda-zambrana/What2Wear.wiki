@@ -20,6 +20,8 @@ Users can save the outfits that they design to custom style boards on their acco
 ## Weather Suggestions 
 Users will get suggestions for what to wear on a daily basis based on their local weather. With an embedded WeatherAPI, What2Wear detects severe weather conditions and predictions in order to suggest certain clothing items to users. For instance, if the application detects that it is raining, it will suggest that users wear a jacket and a pair of rain boots. What2Wear will also integrate the current local temperature and weather on the interface, so users can determine what they want to wear on a daily basis by simply viewing the temperature. 
 
+## Additional Features for Future Implementation (If Time Allows) 
+
 ***
 
 # Non-Functional Features 
