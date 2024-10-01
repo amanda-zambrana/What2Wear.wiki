@@ -19,9 +19,9 @@ GitHub actions will be our CI/CD pipeline tool along with Docker for containeriz
 
 ## Artificial Intelligence
 What2Wear will use external services such as OpenAI or Hugging Face to integrate pre-trained fashion models providing intelligent outfit recommendations. Integrating existing models into our project serves three purposes:
-* 1) It reduces the complexity of our application
-* 2) Avoids the need for us to collect large datasets and build an ML model to train
-* 3) Makes it feasible for us to incorporate a proper smart AI assistant within the semester-long development phase 
+1. It reduces the complexity of our application
+2. Avoids the need for us to collect large datasets and build an ML model to train
+3. Makes it feasible for us to incorporate a proper smart AI assistant within the semester-long development phase 
 
 ## APIs
 We selected three APIs to support our application's core features based on their ease of integration. 
@@ -33,4 +33,8 @@ We selected three APIs to support our application's core features based on their
 ## Security
 Our application will use Auth0 or JWT for user authentication enabling users to create new accounts and login to pre-existing accounts.
 
-What2Wear will be built on a microservices architecture as our application is designed with a mobile-first approach incorporating an API-driven backend for most of our major features. Furthermore, we plan on using MVC(Model-View-Controller) as our design pattern for our backend, Observer pattern for providing real-time notifications to the user and singleton pattern to simplify our API integrations and have them consistent across our codebase. We will incorporate more design patterns as we build upon our solution.  
+## Overall Architecture
+What2Wear will be built on a micro-services architecture as our application is designed with a mobile-first approach incorporating an API-driven backend for most of our major features. 
+* MVC(Model-View-Controller) as our design pattern for our backend
+* Observer pattern for providing real-time notifications to the user
+* Singleton pattern to simplify our API integrations and have them consistent across our codebase. 
