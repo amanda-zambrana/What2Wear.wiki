@@ -1,5 +1,5 @@
 ## Solution 
-self styling is a process ordinarily required to be done at home in one’s personal wardrobe. The process can often be time-consuming, frustrating or confusing. Our solution to this problem is What2Wear, a mobile application designed to help users manage their clothing inventory digitally and create outfits from their wardrobe via their mobile device. 
+Self-styling is a process ordinarily required to be done at home in one’s personal wardrobe. The process can often be time-consuming, frustrating or confusing. Our solution to this problem is What2Wear, a mobile application designed to help users manage their clothing inventory digitally and create outfits from their wardrobe via their mobile device. 
 
 ## Goals 
 The primary functional objectives of our application are to allow users to upload images of their wardrobe items, store them, and categorize them into a digital wardrobe. Additional features include outfit shuffle, smart shuffle, style boards, weather-based styling suggestions, and more! 
