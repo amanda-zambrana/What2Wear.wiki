@@ -5,8 +5,15 @@ The What2Wear User Interface has 4 main screens (easily navigated to via the ico
 ## Home 
 Upon tapping the Home icon in the menu, the user will see this interface: 
 
+The Home UI Gives users an overview of the predicted weather for the day in their local area, including any specific outfit suggestions by the AI stylist based on environmental factors. Users will also see any potential reminders here of outfits that they scheduled to wear for the day. 
+underneath, users will find some quick start buttons that can be used to prompt them to the applications. Main features right from the on boarding homepage. 
+In future implementation, this would also be where users would access the What2Wear social. 
+
 ## Scheduling 
 Upon tapping the Scheduling icon in the menu, the user will see this interface: 
+
+The user is presented with the current month calendar, through which they can tap to navigate to the day that they want to schedule an outfit for (the default is the current date). The screen also displays a small information on the weather temperature for that day. 
+The user has the option to create a new outfit for the day, or choose from outfits or style boards. 
 
 ## Shuffle 
 Upon tapping the Shuffle icon in the menu, the user will see this interface, exhibiting the “Outfit Shuffle” feature: 
