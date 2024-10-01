@@ -1,6 +1,6 @@
 # What2Wear Prototypes
 
-The What2Wear User Interface has 4 main screens (easily navigated to via the icons in the dock menu at the bottom of the screen). 
+The What2Wear User Interface has 4 main screens (easily navigated to via the icons in the dock menu at the bottom of the screen). The main screens include Home, Scheduling, Styling, and My Wardrobe. The following sections outline each page with Prototypes, providing the initial UI screens, navigation between screens, and examples of major features in use.  
 
 ## Home 
 Upon tapping the Home icon in the menu, the user will see this interface: 
