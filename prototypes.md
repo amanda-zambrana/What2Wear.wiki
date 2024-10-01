@@ -1,0 +1,42 @@
+# What2Wear Prototypes
+
+The What2Wear User Interface has 4 main screens (easily navigated to via the icons in the dock menu at the bottom of the screen). 
+
+## Home 
+Upon tapping the Home icon in the menu, the user will see this interface: 
+
+## Scheduling 
+Upon tapping the Scheduling icon in the menu, the user will see this interface: 
+
+## Shuffle 
+Upon tapping the Shuffle icon in the menu, the user will see this interface, exhibiting the “Outfit Shuffle” feature: 
+
+Here, the default is that users will shuffle through their entire inventory for each of the five categories of their wardrobe (accessories, outerwear, tops, bottoms, footwear). If a user does not want a certain layer in their outfit, they can click on the X button next to that layer to exclude it from the overall shuffling. 
+
+Users will click the shuffle button to shuffle each time they want through their entire inventory for each category/layer to generate new random outfit combinations.  If a user wants to save a certain inventory item for a certain layer to the outfit, but they don’t want to save the entire combination that was generated, they can use the thumbtack icon next to that item to pin it to the outfit. Then, the next time they press the shuffle button only the unpinned layers will randomly shuffle and the pinned layer(s) stays the same.
+
+Users can also adjust the filters for the results of their random outfit shuffling: 
+
+Users can tap “Smart Shuffle” to shift the interface into the AI-assisted full outfit suggestion interface: 
+
+Users can adjust the filters for the results of their smart shuffle generations:
+
+### Saving the Outfit
+in either of the random outfit shuffle or the smart shuffle interfaces of the styling UI, the user will press the save button when they are ready to store the outfit that they’ve created. Upon pressing the save button, the user would be prompted to the following screen: 
+
+Users can categorize and customize their outfit details before finalizing the saving of them. Once saved, the outfits are then stored into the my outfit inventory on the my wardrobe/profile page.
+
+## My Wardrobe 
+Upon tapping the My Wardrobe icon in the menu, the user will see their digital wardrobe interface, defaulted to the “Inventory” section: 
+
+Users can tap “Outfits” to shift to the section where they will be able to view and search through all of the outfits they have created and stored: 
+
+Users can also tap “Style Boards” to shift to the section where they will be able to view and search through all of the style boards they have created:
+
+Each of the different views in the digital wardrobe interface feature a floating button with the “+” icon. Upon clicking this button, a pop-up menu is triggered, showing options to create new outfits style boards, and upload new items to their digital closet.
+
+### Add New Item 
+
+### New Outfit 
+
+### New Style Board 
