@@ -32,15 +32,19 @@ Users can adjust the filters for the results of their smart shuffle generations:
 in either of the random outfit shuffle or the smart shuffle interfaces of the styling UI, the user will press the save button when they are ready to store the outfit that they’ve created. Upon pressing the save button, the user would be prompted to the following screen: 
 
 Users can categorize and customize their outfit details before finalizing the saving of them. Once saved, the outfits are then stored into the my outfit inventory on the my wardrobe/profile page.
+also, when they save an outfit, they will automatically have the option to put that outfit right to a particular day in their schedule calendar, as well as the option to store that outfit directly to a style board of their choosing. 
 
 ## My Wardrobe 
 Upon tapping the My Wardrobe icon in the menu, the user will see their digital wardrobe interface, defaulted to the “Inventory” section: 
 
 Users can tap “Outfits” to shift to the section where they will be able to view and search through all of the outfits they have created and stored: 
+when looking at each outfit individually users will also notice that they have the option to click for more and then from there they’ll also be able to add that outfit to any of their style boards or schedule that outfit for a specific day. 
 
 Users can also tap “Style Boards” to shift to the section where they will be able to view and search through all of the style boards they have created:
 
 Each of the different views in the digital wardrobe interface feature a floating button with the “+” icon. Upon clicking this button, a pop-up menu is triggered, showing options to create new outfits style boards, and upload new items to their digital closet.
+
+When adding a new inventory item, outfit or style board users will be able to customize the attributes of it. For example, as shown in the images below, they’ll be able to specify the color style type, etc., of the item outfit or board.  They will also be able to add a custom name for the item outfit or board that will be used to help them search their inventory. 
 
 ### Add New Item 
 
