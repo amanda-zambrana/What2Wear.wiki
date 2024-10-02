@@ -57,4 +57,6 @@ Each of the different views in the digital wardrobe interface feature a floating
 
 <img src="https://github.com/amanda-zambrana/What2Wear/blob/main/wiki-images/Add-Create-New.png" width="400"/>
 
-When adding a new inventory item, outfit or style board users will be able to customize the attributes of it. For example, as shown in the images below, they’ll be able to specify the color style type, etc., of the item outfit or board.  They will also be able to add a custom name for the item outfit or board that will be used to help them search their inventory. 
+When adding a new inventory item, outfit or style board users will be able to customize the attributes of it. For example, as shown in the image below, they’ll be able to specify the color style type, etc., of the item outfit or board.  They will also be able to add a custom name for the item outfit or board that will be used to help them search their inventory. 
+
+<img src="https://github.com/amanda-zambrana/What2Wear/blob/main/wiki-images/Add-New-Item.png" width="400"/>
