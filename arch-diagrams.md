@@ -11,4 +11,4 @@
 
 **Container Diagram**: The second diagram is our container diagram for our system which focuses more on the various components that make up the system and their interactions with each other.
 
-![Container_Diagram_What2Wear](https://github.com/user-attachments/assets/04899174-b2ac-4235-8f80-36915d485a06)
+![What2WearContainerDiagram](https://github.com/user-attachments/assets/4feff8cf-386c-4c66-9f98-0fb531b1478a)
