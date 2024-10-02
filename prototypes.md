@@ -6,7 +6,7 @@ The What2Wear User Interface has 4 main screens (easily navigated to via the ico
 Upon launching the application or by tapping the Home icon in the menu, the user will see this interface: 
 
 The Home UI Gives users an overview of the predicted weather for the day in their local area, including any specific outfit suggestions by the AI stylist based on environmental factors. Users will also see any potential reminders here of outfits that they scheduled to wear for the day. 
-underneath, users will find some quick start buttons that can be used to prompt them to the applications. Main features right from the on boarding homepage. 
+Underneath, users will find some quick start buttons that can be used to prompt them to the application's main features right from the onboarding homepage. 
 In future implementation, this would also be where users would access the What2Wear social. 
 
 ## Scheduling 
