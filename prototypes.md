@@ -5,7 +5,8 @@ The What2Wear User Interface has 4 main screens (easily navigated to via the ico
 ## Home 
 Upon launching the application or by tapping the Home icon in the menu, the user will see this interface: 
 
-The Home UI Gives users an overview of the predicted weather for the day in their local area, including any specific outfit suggestions by the AI stylist based on environmental factors. Users will also see any potential reminders here of outfits that they scheduled to wear for the day. 
+
+The Home UI gives users an overview of the predicted weather for the day in their local area, including any specific outfit suggestions by the AI stylist based on environmental factors. Users will also see any potential reminders here of outfits that they scheduled to wear for the day. 
 Underneath, users will find some quick start buttons that can be used to prompt them to the application's main features right from the onboarding homepage. 
 In future implementation, this would also be where users would access the What2Wear social. 
 
@@ -13,20 +14,17 @@ In future implementation, this would also be where users would access the What2W
 Upon tapping the Scheduling icon in the menu, the user will see this interface: 
 
 The user is presented with the current month calendar, through which they can tap to navigate to the day that they want to schedule an outfit for (the default is the current date). The screen also displays a small information on the weather temperature for that day. 
-The user has the option to create a new outfit for the day, or choose from outfits or style boards. 
+The user has the option to create a new outfit for the day, or choose from their saved outfits or style boards. 
 
-## Shuffle 
+## Styling
 Upon tapping the Shuffle icon in the menu, the user will see this interface, exhibiting the “Outfit Shuffle” feature: 
 
 Here, the default is that users will shuffle through their entire inventory for each of the five categories of their wardrobe (accessories, outerwear, tops, bottoms, footwear). If a user does not want a certain layer in their outfit, they can click on the X button next to that layer to exclude it from the overall shuffling. 
 
-Users will click the shuffle button to shuffle each time they want through their entire inventory for each category/layer to generate new random outfit combinations.  If a user wants to save a certain inventory item for a certain layer to the outfit, but they don’t want to save the entire combination that was generated, they can use the thumbtack icon next to that item to pin it to the outfit. Then, the next time they press the shuffle button only the unpinned layers will randomly shuffle and the pinned layer(s) stays the same.
-
-Users can also adjust the filters for the results of their random outfit shuffling: 
+Users will click the shuffle icon each time they want through their entire inventory for each category/layer to generate new random outfit combinations. If a user wants to save a certain inventory item for a specific layer to the outfit, but they don’t want to save the entire combination that was generated, they can use the thumbtack icon next to that item to pin it to the outfit. Then, the next time they press the shuffle icon, only the unpinned layers will randomly shuffle and the pinned layer(s) stays the same. Users can also adjust the filters for the results of their random outfit shuffling. 
 
 Users can tap “Smart Shuffle” to shift the interface into the AI-assisted full outfit suggestion interface: 
-
-Users can adjust the filters for the results of their smart shuffle generations:
+Here, they can tap the Regenerate icon as often as they want to generate new full outfit combinations, suggested by their smart stylist which uses AI to create matching outfit combinations from the user's own digital wardrobe. Users can also adjust the filters for the results of their smart shuffle generations. 
 
 ### Saving the Outfit
 in either of the random outfit shuffle or the smart shuffle interfaces of the styling UI, the user will press the save button when they are ready to store the outfit that they’ve created. Upon pressing the save button, the user would be prompted to the following screen: 
