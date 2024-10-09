@@ -1,5 +1,5 @@
 ## Frontend (Mobile Application) 
-* **Framework** - React Native
+* **Framework** - React Native (Expo App)
 * **UI Library** - React Native Paper or Material-UI for React Native
 
 ## Backend 
