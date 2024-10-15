@@ -41,16 +41,16 @@ developed UI, including main tabs and enhancing certain features such as changin
 Also project management tasks for team organization, and GitHub wiki organization. made checklist for work to do for class submissions as well as work to go over during entire group meetings.
      **This coming week:** compete the testing pipeline 
 
-* **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
+* **Siddharth**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
      **This coming week:** be able to run one full performance test
 
-* **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
+* **Karthik**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
      **This coming week:** be able to run one full performance test
 
-* **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
+* **Meghana**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
      **This coming week:** be able to run one full performance test
 
-* **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
+* **Harsha**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
      **This coming week:** be able to run one full performance test
 
 
