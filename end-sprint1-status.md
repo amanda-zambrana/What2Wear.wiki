@@ -45,6 +45,15 @@ Also project management tasks for team organization, and GitHub wiki organizatio
 * **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
      **This coming week:** be able to run one full performance test
 
+* **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
+     **This coming week:** be able to run one full performance test
+
+* **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
+     **This coming week:** be able to run one full performance test
+
+* **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
+     **This coming week:** be able to run one full performance test
+
 
 ## Team activities:
 
