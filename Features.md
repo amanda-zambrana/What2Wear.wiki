@@ -20,10 +20,13 @@ Users can save the outfits that they design to custom style boards on their acco
 ## Weather Suggestions 
 Users will get suggestions for what to wear on a daily basis based on their local weather. With an embedded WeatherAPI, What2Wear detects severe weather conditions and predictions in order to suggest certain clothing items to users. For instance, if the application detects that it is raining, it will suggest that users wear a jacket and a pair of rain boots. What2Wear will also integrate the current local temperature and weather on the interface, so users can determine what they want to wear on a daily basis by simply viewing the temperature. 
 
+## Outfit Scheduling
+With integrated calendars, users will be able to plan their outfits ahead of time and store them to specific dates in their personal styling calendar. 
+
 ***
 
 > ## Additional Features for Future Implementation (If Time Allows) 
-> * **Outfit Planning:** With integrated calendars, users will be able to plan their outfits ahead of time and store them to specific dates in their personal styling calendar. There is an accompanying option to receive notifications/reminders of outfits that the user has planned for a given day.
+> * **Schedule Notifications:** Users have an accompanying option to the outfit scheduling feature such that they can receive notifications/reminders of outfits that the user has planned for a given day.
 > * **Outfit Analytics:** Users can view analytics on their styling tendencies such as their most and least worn wardrobe items. 
 > * **What2Wear Social:** Users can view the wardrobe inventory of their friends and actually create outfit suggestions for them from their own digital closets! 
 > * **In-App Shopping:** Users will be able to browse and/or purchase clothing directly through the app. Clothing suggestions will be presented to them based on the items that they already have in their personal wardrobe. 
