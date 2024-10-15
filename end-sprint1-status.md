@@ -39,7 +39,7 @@ _For each team member, describe what work was done in the past week, how it cont
 * **Amanda**: Worked on Building out the automated test pipeline, contributing to the CI/CD feature.  Becoming more familiar with some of the devops tooling. 
 
 developed UI, including main tabs and enhancing certain features such as changing buttons to tabs for a cleaner look. 
-Also project management tasks for team organization, and GitHub wiki organization. 
+Also project management tasks for team organization, and GitHub wiki organization. made checklist for work to do for class submissions as well as work to go over during entire group meetings.
      **This coming week:** compete the testing pipeline 
 
 * **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
