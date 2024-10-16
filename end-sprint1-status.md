@@ -41,8 +41,9 @@ _For each team member, describe what work was done in the past week, how it cont
 * **Amanda**: Established the React Native expo app. Built out the repository structure and updated README file accordingly. UI development including all four main tabs of the app, major components of layout for each page including different state views for Wardrobe and Style tabs, as well as navigation between all. Project management tasks for wiki organization, team collaboration, and class submissions. 
      **This coming week:** Setting up docker, adding functional spaces to the UI where users can upload images so we can connect the image processing to the backend. Enhance UI for the basic outfit shuffle feature, as well as 'Inventory' and 'Outfits' in wardrobe tab. 
 
-* **Siddharth**: 
-     **This coming week:** 
+* **Siddharth**: Worked on building the frontend login and signup for our application including navigation to and from. Worked on implementing user inputs and other aspects of login and sign-up.       
+
+**This coming week:** I plan to integrate authentication logic for login and sign-up, work on any bugs left over from the previous sprint, complete other user stories, and refine some of the UI aspects for sign-in and sign-up based on developing the authentication further. 
 
 * **Karthik**: 
      **This coming week:** 
