@@ -43,14 +43,14 @@ For the next week (the first half of sprint 2) we want to begin development of o
 * **Siddharth**: Worked on building the frontend login and signup for our application including navigation to and from. Worked on implementing user inputs and other aspects of login and sign-up.       
   * **This coming week:** I plan to integrate authentication logic for login and sign-up, work on any bugs left over from the previous sprint, complete other user stories, and refine some of the UI aspects for sign-in and sign-up based on developing the authentication further. 
 
-* **Karthik**: 
-  * **This coming week:** 
+* **Karthik**: Worked on database setup and organization in the backend. Also built the backend database for user account details storage. 
+  * **This coming week:** Work on connecting the user login/signup backend with the frontend in order to finalize the sign up and login processes, giving users access to their main UI and user data. Also work on connecting the backend databases with the frontend such that user data can be stored and retrieved. 
 
-* **Meghana**: 
-  * **This coming week:** 
+* **Meghana**: Helped in developing the UI for user login and signup. Worked on database setup 
+  * **This coming week:** Work on image processing and storage, including exploring the options for cloud storage to find a potential free option compatible with our application's needs (if all else fails, resort to local storage).
 
-* **Harsha**: 
-  * **This coming week:** 
+* **Harsha**: Worked on database setup and organization in the backend. Also built the backend database for user account details storage. 
+  * **This coming week:** Work on image processing and storage. Implementing the CloudinaryAPI to process user image uploads in order to store the images and provide the ability to retrieve them to display back on the user's wardrobe tab. 
 
 
 ## Team activities:
