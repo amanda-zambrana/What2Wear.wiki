@@ -39,7 +39,7 @@ For the next week (the first half of sprint 2) we want to begin development of o
 _For each team member, describe what work was done in the past week, how it contributed to which feature, and what is that team member's planned activities for the upcoming week_
 
 * **Amanda**: Established the React Native expo app. Built out the repository structure and updated README file accordingly. UI development including all four main tabs of the app, major components of layout for each page including different state views for Wardrobe and Style tabs, as well as navigation between all. Project management tasks for wiki organization, team collaboration, and class submissions. 
-     **This coming week:** Begin Sprint 2 tasks including 
+     **This coming week:** Setting up docker, adding functional spaces to the UI where users can upload images so we can connect the image processing to the backend. Enhance UI for the basic outfit shuffle feature, as well as 'Inventory' and 'Outfits' in wardrobe tab. 
 
 * **Siddharth**: 
      **This coming week:** 
