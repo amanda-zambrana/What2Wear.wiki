@@ -17,6 +17,7 @@ In this sprint, we are mainly focusing on developing all aspects of the inventor
 ## User login/signup
 * Connect to the backend such that users can create accounts and log into existing accounts
 * When a user logs in, they should then be able to access the main application UI, including their own personal digital inventory data
+* Adding authentication through Auth0 or another service
 
 ***
 
