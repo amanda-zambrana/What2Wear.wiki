@@ -46,25 +46,31 @@ main goal is to finish the get the time feature.
 ## Individual Team Member Status:
 _For each team member, describe what work was done in the past week, how it contributed to which feature, and what is that team member's planned activities for the upcoming week_
 
-* **Frank**: Worked on Building out the automated test pipeline, contributing to the CI/CD feature.  Becoming more familiar with some of the devops tooling. 
-     **This coming week:** compete the testing pipeline 
+* **Amanda**: 
+  * **This coming week:** 
 
-* **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
-     **This coming week:** be able to run one full performance test
+* **Siddharth**:     
+  * **This coming week:** 
+
+* **Karthik**: 
+  * **This coming week:** 
+
+* **Meghana**: 
+  * **This coming week:** 
+
+* **Harsha**: 
+  * **This coming week:** 
 
 
 ## Team activities:
 
 _Description of activities in past week and who was involved.  List meetings and their purpose and who attended_
 
-* Working group meeting 2/14/2022 All, except Chai
-* Pair programming on the reporting dashboard API 2/12, 2/13 Frank & Chai
+* Working group meeting 10/22/2024 All, except Harsha
 
 ## Team Project Decisions:
 
 _Include any decisions that were made which change the project vision, scope, requirements or architecture.  Also include rationale for decision_
-
-* Increased scope to include usability testing of the front-end GUI.  We realized that this was crucial to make sure that ...
 
 * Eliminated Docker containerization from project plans. After evaluation of End-of-Sprint-1 feedback as well as additional research on the matter, we came to the conclusion that we do not necessarily need Docker to containerize our app for the purpose of this project. Since we are planning to only run the app on a few devices and access a shared database, we can take another approach than Docker. Instead, we plan to focus on our cloud database. Rather than containerizing everything, we plan to connect all of our devices to a cloud Firebase database. This way, our application running on different devices can access the same database over the internet without the need for a containerized environment. 
 
