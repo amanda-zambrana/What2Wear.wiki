@@ -16,8 +16,8 @@ Update this table according to mid sprint 2
 | Integration of Authentication with App | :yellow_circle: | 20% |
 | Image Upload, Processing, & Storage | :yellow_circle: | 5% |
 | Digital Wardrobe Rendering / Browse Inventory | :yellow_circle: | 10% |
-| Basic Outfit Shuffle | :yellow_circle: | 5% |
-| Smart Outfit Shuffle | :yellow_circle: | 5% |
+| Basic Outfit Shuffle | :yellow_circle: | 10% |
+| Smart Outfit Shuffle | :yellow_circle: | 10% |
 | Outfit Store & Browse in Wardrobe | :yellow_circle: | 10% |
 | Style Boards | :yellow_circle: | 10% |
 | Getting the Weather Module | :red_circle: | 0% |
@@ -45,8 +45,8 @@ main goal is to finish the get the time feature.
 ## Individual Team Member Status:
 _For each team member, describe what work was done in the past week, how it contributed to which feature, and what is that team member's planned activities for the upcoming week_
 
-* **Amanda**: 
-  * **This coming week:** 
+* **Amanda**: Added additional features to the frontend for facilitation of the new features to be implemented this sprint. Currently working on setting up the Firebase storage for user image uploads to be stored. 
+  * **This coming week:** Complete the setup of Firebase storage for user images, finish the development of frontend aspect of user uploading images to inventory and retrieving them to build the digital wardrobe. Also begin work on basic outfit shuffle feature. 
 
 * **Siddharth**:     
   * **This coming week:** 
