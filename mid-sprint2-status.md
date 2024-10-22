@@ -32,15 +32,14 @@ Update this table according to mid sprint 2
 | Security Testing | :red_circle: | 0% |
 
 ## Current Project Status: AMBER
-_give a high level assessment of the status of the project.  Assess the project as either GREEN: all is going as planned, AMBER: there are some concerns with the progress, or technical challenges, or RED: we feel that the project is in trouble.   Describe why you assessed the project the way you did._
-
-Having trouble getting the time module to work.  The API we were depending on is 
-not working as expected.   If we can solve that then weâ€™ll be back on track
+Currently, we are experiencing a blocker as we are waiting on the backend to be connected to the frontend. Most of the issues for Sprint 2 are dependent on the backend being accessible to all team members. Further development is on hold, waiting for the backend to be completed. Once we can have the cloud storage accessible, we can move forward with new feature implementation and hopefully finish all sprint 2 tasks on time. 
 
 ## Team Goals for the upcoming week: 
 _describe the major goals that the team will focus on for the next week_
 
-We want to resolve the technical issue with the deployment tool.  Other than that our 
+We need to resolve the issue of making the Firebase backend available to all.  
+
+Other than that our 
 main goal is to finish the get the time feature.  
 
 ## Individual Team Member Status:
