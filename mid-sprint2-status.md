@@ -65,7 +65,8 @@ _For each team member, describe what work was done in the past week, how it cont
 
 _Description of activities in past week and who was involved.  List meetings and their purpose and who attended_
 
-* Working group meeting 10/22/2024 All, except Harsha
+* Working group meeting 10/22/2024, All
+* Working session on the Firebase backend 10/22/2024, Amanda, Siddharth, & Meghana
 
 ## Team Project Decisions:
 
