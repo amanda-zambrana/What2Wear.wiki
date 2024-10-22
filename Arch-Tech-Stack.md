@@ -18,8 +18,8 @@
 
 ## Cloud Infrastructure 
 * **CI/CD** - GitHub Actions for automating build, test, and deployment
-* **Containerization** - Docker to containerize our backend and AI model for easier application deployment
 * **Cloud Hosting** - Azure, AWS or GCP for hosting the backend, database, and AI services
+* **Cloud Storage** - Firebase cloud for storing user data 
 
 ## User Authorization & Authentication
 * **Auth0 or JWT (JSON Web Tokens)** - for custom setup of authentication in Node.js backend 
