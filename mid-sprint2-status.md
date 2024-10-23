@@ -46,8 +46,8 @@ _For each team member, describe what work was done in the past week, how it cont
 * **Karthik**: 
   * **This coming week:** 
 
-* **Meghana**: 
-  * **This coming week:** 
+* **Meghana**: Worked in user authentication logic for both sign-up and sign-in. Researched on various cloud databases and decided on going ahead with azure database. Collaborated with Karthik.
+  * **This coming week:**  Next steps is to work on creating an active user session throughout the application under a profile, 
 
 * **Harsha**: 
   * **This coming week:** 
