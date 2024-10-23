@@ -70,10 +70,7 @@ _Description of activities in past week and who was involved.  List meetings and
 
 ## Team Project Decisions:
 
-_Include any decisions that were made which change the project vision, scope, requirements or architecture.  Also include rationale for decision_
-
 * Eliminated Docker containerization from project plans. After evaluation of End-of-Sprint-1 feedback as well as additional research on the matter, we came to the conclusion that we do not necessarily need Docker to containerize our app for the purpose of this project. Since we are planning to only run the app on a few devices and access a shared database, we can take another approach than Docker. Instead, we plan to focus on our cloud database. Rather than containerizing everything, we plan to connect all of our devices to a cloud Firebase database. This way, our application running on different devices can access the same database over the internet without the need for a containerized environment. 
 
 ## Other Comments:
-_this is anything else to be raised for attention_
 No other comments
