@@ -41,7 +41,7 @@ _For each team member, describe what work was done in the past week, how it cont
   * **This coming week:** Complete the setup of Firebase storage for user images, finish the development of frontend aspect of user uploading images to inventory and retrieving them to build the digital wardrobe. Also begin work on basic outfit shuffle feature. 
 
 * **Siddharth**:     
-  * **This coming week:** 
+  * **This coming week:** Worked in user authentication logic for both sign-up and signin using firebase. Next steps is to work on creating an active user session throughout the application under a profile
 
 * **Karthik**: 
   * **This coming week:** 
