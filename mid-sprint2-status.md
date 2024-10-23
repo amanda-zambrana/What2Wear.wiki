@@ -8,8 +8,8 @@
 
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
-| User Account Creation, Login / Signup | :yellow_circle: | 80% |
-| Integration of Authentication with App | :yellow_circle: | 50% |
+| User Account Creation, Login / Signup | :yellow_circle: | 100% |
+| Integration of Authentication with App | :yellow_circle: | 90% |
 | Image Upload, Processing, & Storage | :yellow_circle: | 15% |
 | Digital Wardrobe Rendering / Browse Inventory | :yellow_circle: | 10% |
 | Basic Outfit Shuffle | :yellow_circle: | 10% |
