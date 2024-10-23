@@ -43,13 +43,13 @@ _For each team member, describe what work was done in the past week, how it cont
 * **Siddharth**: Worked in user authentication logic for both sign-up and signin using firebase. 
   * **This coming week:** Next steps is to work on creating an active user session throughout the application under a profile
 
-* **Karthik**: 
+* **Karthik**: Worked with backend code and made connection to frontend and backend. Worked with all the backend API's.
   * **This coming week:** 
 
 * **Meghana**: Worked in user authentication logic for both sign-up and sign-in. Researched on various cloud databases and decided on going ahead with azure database. Collaborated with Karthik.
-  * **This coming week:**  Next steps is to work on creating an active user session throughout the application under a profile, 
+  * **This coming week:**  Next steps is to work on creating an active user session throughout the application under a profile, working on image processing and storage.
 
-* **Harsha**: 
+* **Harsha**: Worked with backend code and made connection to frontend and backend. Worked with all the backend API's.
   * **This coming week:** 
 
 
