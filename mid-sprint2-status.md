@@ -1,20 +1,16 @@
 # Project Status Update
 
-_remove any comments in this markdown file that are italicized._
-
 ### Mid of Sprint 2
 ### Date:  10/23/2024
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
 
-Update this table according to mid sprint 2
-
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
-| User Account Creation, Login / Signup | :yellow_circle: | 50% |
-| Integration of Authentication with App | :yellow_circle: | 20% |
-| Image Upload, Processing, & Storage | :yellow_circle: | 5% |
+| User Account Creation, Login / Signup | :yellow_circle: | 80% |
+| Integration of Authentication with App | :yellow_circle: | 50% |
+| Image Upload, Processing, & Storage | :yellow_circle: | 15% |
 | Digital Wardrobe Rendering / Browse Inventory | :yellow_circle: | 10% |
 | Basic Outfit Shuffle | :yellow_circle: | 10% |
 | Smart Outfit Shuffle | :yellow_circle: | 10% |
@@ -58,8 +54,6 @@ _For each team member, describe what work was done in the past week, how it cont
 
 
 ## Team activities:
-
-_Description of activities in past week and who was involved.  List meetings and their purpose and who attended_
 
 * Working group meeting 10/22/2024, All
 * Working session on the Firebase backend 10/22/2024, Amanda, Siddharth, & Meghana
