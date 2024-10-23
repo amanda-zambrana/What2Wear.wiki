@@ -35,12 +35,8 @@ Update this table according to mid sprint 2
 Currently, we are experiencing a blocker as we are waiting on the backend to be connected to the frontend. Most of the issues for Sprint 2 are dependent on the backend being accessible to all team members. Further development is on hold, waiting for the backend to be completed. Once we can have the cloud storage accessible, we can move forward with new feature implementation and hopefully finish all sprint 2 tasks on time. 
 
 ## Team Goals for the upcoming week: 
-_describe the major goals that the team will focus on for the next week_
 
-We need to resolve the issue of making the Firebase backend available to all.  
-
-Other than that our 
-main goal is to finish the get the time feature.  
+We need to resolve the issue of making the Firebase backend available to all. We are very close to solving the issue and getting the code merged. Then, we will move into the image upload and storage for digital wardrobe creation. From there, we plan to start the basic outfit shuffle feature during this sprint as well. 
 
 ## Individual Team Member Status:
 _For each team member, describe what work was done in the past week, how it contributed to which feature, and what is that team member's planned activities for the upcoming week_
