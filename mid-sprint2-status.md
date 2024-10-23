@@ -50,7 +50,7 @@ For each team member, describe what work was done in the past week, how it contr
   * **This coming week:**  Next steps are to work on creating an active user session throughout the application under a profile along with Siddharth, working on image processing and storage. Collaborating with Karthik to work on cloud database
 
 * **Harsha**: Worked with backend code and made connections to frontend and backend. Worked with all the backend API's.
-  * **This coming week:** Connecting frontend and backend along with Karthik.
+  * **This coming week:** Continue working on backend tasks with Karthik, assist in integrating backend services for features like image upload and outfit shuffle..
 
 
 ## Team activities:
