@@ -35,7 +35,7 @@ Currently, we are experiencing a blocker as we are waiting on the backend to be 
 We need to resolve the issue of making the Firebase backend available to all. We are very close to solving the issue and getting the code merged. Then, we will move into the image upload and storage for digital wardrobe creation. From there, we plan to start the basic outfit shuffle feature during this sprint as well. 
 
 ## Individual Team Member Status:
-_For each team member, describe what work was done in the past week, how it contributed to which feature, and what is that team member's planned activities for the upcoming week_
+For each team member, describe what work was done in the past week, how it contributed to which feature, and what is that team member's planned activities for the upcoming week.
 
 * **Amanda**: Added additional features to the frontend for facilitation of the new features to be implemented this sprint. Currently working on setting up the Firebase storage for user image uploads to be stored. 
   * **This coming week:** Complete the setup of Firebase storage for user images, finish the development of frontend aspect of user uploading images to inventory and retrieving them to build the digital wardrobe. Also begin work on basic outfit shuffle feature. 
@@ -43,14 +43,14 @@ _For each team member, describe what work was done in the past week, how it cont
 * **Siddharth**: Worked in user authentication logic for both sign-up and signin using firebase. 
   * **This coming week:** Next steps is to work on creating an active user session throughout the application under a profile
 
-* **Karthik**: Worked with backend code and making connection to frontend and backend. Worked with all the backend API's.
-  * **This coming week:** Connecting frontend and backend, Collaborating with meghana to work on cloud database
+* **Karthik**: Worked with backend code and making connections to the frontend and backend. Worked with all the backend API's.
+  * **This coming week:** Connecting frontend and backend along with Harsha, collaborating with Meghana to work on cloud database.
 
 * **Meghana**: Worked in user authentication logic for both sign-up and sign-in. Researched on various cloud databases and decided on going ahead with azure database. Collaborated with Karthik.
-  * **This coming week:**  Next steps is to work on creating an active user session throughout the application under a profile, working on image processing and storage.
+  * **This coming week:**  Next steps are to work on creating an active user session throughout the application under a profile along with Siddharth, working on image processing and storage. Collaborating with Karthik to work on cloud database
 
-* **Harsha**: Worked with backend code and made connection to frontend and backend. Worked with all the backend API's.
-  * **This coming week:** Connecting frontend and backend.
+* **Harsha**: Worked with backend code and made connections to frontend and backend. Worked with all the backend API's.
+  * **This coming week:** Connecting frontend and backend along with Karthik.
 
 
 ## Team activities:
