@@ -1,0 +1,79 @@
+# Project Status Update
+
+_remove any comments in this markdown file that are italicized._
+
+### End of Sprint 2
+### Date:  10/30/2024
+
+## Major Project Feature Summary:
+
+**Major Project Feature % completed to date**
+
+** Update this below for end of sprint 2 ** 
+
+| Feature | Status | Completion Percentage |
+| -- | -- | -- |
+| User Account Creation, Login / Signup | :green_circle: | 100% |
+| Integration of Authentication with App | :green_circle: | 90% |
+| Image Upload, Processing, & Storage | :yellow_circle: | 60% |
+| Digital Wardrobe Rendering / Browse Inventory | :yellow_circle: | 10% |
+| Basic Outfit Shuffle | :yellow_circle: | 20% |
+| Smart Outfit Shuffle | :yellow_circle: | 10% |
+| Outfit Store & Browse in Wardrobe | :yellow_circle: | 15% |
+| Style Boards | :yellow_circle: | 15% |
+| Getting the Weather Module | :red_circle: | 0% |
+| AI Weather Suggestions | :red_circle: | 0% |
+| Outfit Scheduling | :red_circle: | 0% |
+| Cloud Hosting | :red_circle: | 0% |
+| CI/CD implementation with Github Actions | :red_circle: | 0% |
+| |  |  |
+| Performance Testing | :red_circle: | 0% |
+| Usability Testing | :red_circle: | 0% |
+| Reliability Testing | :red_circle: | 0% |
+| Security Testing | :red_circle: | 0% |
+
+## Current Project Status: AMBER
+_give a high level assessment of the status of the project.  Assess the project as either GREEN: all is going as planned, AMBER: there are some concerns with the progress, or technical challenges, or RED: we feel that the project is in trouble.   Describe why you assessed the project the way you did._
+
+Having trouble getting the time module to work.  The API we were depending on is 
+not working as expected.   If we can solve that then weâ€™ll be back on track
+
+## Team Goals for the upcoming week: 
+_describe the major goals that the team will focus on for the next week_
+
+We want to resolve the technical issue with the deployment tool.  Other than that our 
+main goal is to finish the get the time feature.  
+
+## Individual Team Member Status:
+_For each team member, describe what work was done in the past week, how it contributed to which feature, and what is that team member's planned activities for the upcoming week_
+
+* **Amanda**: 
+  * **This coming week:** 
+
+* **Siddharth**: 
+  * **This coming week:** 
+
+* **Karthik**: 
+  * **This coming week:** 
+
+* **Meghana**: 
+  * **This coming week:** 
+
+* **Harsha**: 
+  * **This coming week:** 
+
+
+## Team activities:
+
+_Description of activities in past week and who was involved.  List meetings and their purpose and who attended_
+
+* Working session on the Firebase backend 10/22/2024, Amanda, Siddharth, & Meghana
+
+## Team Project Decisions:
+
+_Include any decisions that were made which change the project vision, scope, requirements or architecture.  Also include rationale for decision_
+
+* Increased scope to include usability testing of the front-end GUI.  We realized that this was crucial to make sure that ...
+
+## Other Comments:
+No other comments
