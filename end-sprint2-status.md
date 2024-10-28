@@ -47,7 +47,7 @@ main goal is to finish the get the time feature.
 ## Individual Team Member Status:
 _For each team member, describe what work was done in the past week, how it contributed to which feature, and what is that team member's planned activities for the upcoming week_
 
-* **Amanda**: 
+* **Amanda**: Developed the frontend for user image upload for adding a new item & implemented Cloudinary API to generate URLs for user-uploaded images to be stored in the database. Added additional frontend UI features (including...) during time waiting to work on dependent tasks. 
   * **This coming week:** 
 
 * **Siddharth**: 
