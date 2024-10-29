@@ -33,22 +33,18 @@ _remove any comments in this markdown file that are italicized._
 | Security Testing | :red_circle: | 0% |
 
 ## Current Project Status: AMBER
-_give a high level assessment of the status of the project.  Assess the project as either GREEN: all is going as planned, AMBER: there are some concerns with the progress, or technical challenges, or RED: we feel that the project is in trouble.   Describe why you assessed the project the way you did._
 
-Having trouble getting the time module to work.  The API we were depending on is 
-not working as expected.   If we can solve that then weâ€™ll be back on track
+We had some trouble getting the user session state established due to some errors integrating Firebase with React Native Expo app. This blocker prevented us from working on some dependent tasks. We overcame the blockers and got back to work, fast-tracking some of the dependent tasks. We have one task (develop basic outfit shuffle) that we are still working on from this sprint which we will complete in the beginning of Sprint 3. Aside from this, we will be completely on track. 
 
-## Team Goals for the upcoming week: 
-_describe the major goals that the team will focus on for the next week_
+## Team Goals for the upcoming week:  
 
-We want to resolve the technical issue with the deployment tool.  Other than that our 
-main goal is to finish the get the time feature.  
+We have already resolved the issue with user session state, now we want to complete the remaining task from Sprint 2, then begin with the Sprint 3 tasks. In the first week of Sprint 3, we will start with establishing the ability for users to store outfits, then create style boards from there and move into the other tasks including setting up Github Actions, setting up the cloud hosting for the app, and integrating a Weather API. 
 
 ## Individual Team Member Status:
 _For each team member, describe what work was done in the past week, how it contributed to which feature, and what is that team member's planned activities for the upcoming week_
 
-* **Amanda**: Developed the frontend for user image upload for adding a new item & implemented Cloudinary API to generate URLs for user-uploaded images to be stored in the database. Configured Firestore database. Completed the image processing and storage feature, storage image URLs and their associated details into the firestore database for the specific user. Added additional frontend UI features (including...) during time waiting to work on dependent tasks. 
-  * **This coming week:** 
+* **Amanda**: Developed the frontend for user image upload for adding a new item & implemented Cloudinary API to generate URLs for user-uploaded images to be stored in the database. Configured Firestore database. Completed the image processing and storage feature, storage image URLs and their associated details into the firestore database for the specific user. Added additional frontend UI features (including linking create new outfit button functionalities, implementing the current date on the schedule tab, adding buttons for future filtering on the wardrobe inventory state, and developing search bars for future searching on all 3 states of wardrobe tab) during time waiting to work on dependent tasks. 
+  * **This coming week:** Work on wrapping up the Sprint 2 fallover dependent task, then move into establishing the ability to save shuffled outfits to the user's wardrobe (storing in Firestore database), moving toward creating style boards from there. 
 
 * **Siddharth**: I worked on integrating firebase authentication for our previous sprint's signup and login functionality. Additionally, I worked on creating user session states across app sessions, allowing users to remain logged onto the app even when closing it completely by creating a reusable global user session state to access user information simplifying user session state management throughout the app. Also worked on improving the user signup and login with improved validation checks to prevent incomplete submissions and some other bugs along with working on some UI improvements to the application. 
   * **This coming week:** 
