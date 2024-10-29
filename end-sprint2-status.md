@@ -1,15 +1,11 @@
 # Project Status Update
 
-_remove any comments in this markdown file that are italicized._
-
 ### End of Sprint 2
 ### Date:  10/30/2024
 
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
-
-** Update this below for end of sprint 2 ** 
 
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
@@ -41,7 +37,6 @@ We had some trouble getting the user session state established due to some error
 We have already resolved the issue with user session state, now we want to complete the remaining task from Sprint 2, then begin with the Sprint 3 tasks. In the first week of Sprint 3, we will start with establishing the ability for users to store outfits, then create style boards from there and move into the other tasks including setting up Github Actions, setting up the cloud hosting for the app, and integrating a Weather API. 
 
 ## Individual Team Member Status:
-_For each team member, describe what work was done in the past week, how it contributed to which feature, and what is that team member's planned activities for the upcoming week_
 
 * **Amanda**: Developed the frontend for user image upload for adding a new item & implemented Cloudinary API to generate URLs for user-uploaded images to be stored in the database. Configured Firestore database. Completed the image processing and storage feature, storage image URLs and their associated details into the firestore database for the specific user. Added additional frontend UI features (including linking create new outfit button functionalities, implementing the current date on the schedule tab, adding buttons for future filtering on the wardrobe inventory state, and developing search bars for future searching on all 3 states of wardrobe tab) during time waiting to work on dependent tasks. 
   * **This coming week:** Work on wrapping up the Sprint 2 fallover dependent task, then move into establishing the ability to save shuffled outfits to the user's wardrobe (storing in Firestore database), moving toward creating style boards from there. 
@@ -67,12 +62,13 @@ _Description of activities in past week and who was involved.  List meetings and
 * Session on implementing firebase & replacing spring security 10/23/2024, Harsha, Meghana & Karthik
 * Collaborating on user session & image processing 10/27/2024, Amanda & Siddharth
 * Collaboration on backend integration 10/29/2024, Karthik, Harsha & Meghana
+* Sprint 2 retrospective meeting & planning for Sprint 3 10/29/2024, All 
 
 ## Team Project Decisions:
 
 _Include any decisions that were made which change the project vision, scope, requirements or architecture.  Also include rationale for decision_
 
-* Increased scope to include usability testing of the front-end GUI.  We realized that this was crucial to make sure that ...
+* No major changes were made to the project during this sprint. 
 
 ## Other Comments:
-I faced a surprising amount of trouble integrating the user session state across the application when using expo. Due to vendor bugs, typescript was unable to recognize session persistence properly, which apparently stemmed from missing, bugged, or incomplete definitions within the firebase module when used in expo. 
+* Siddharth: I faced a surprising amount of trouble integrating the user session state across the application when using expo. Due to vendor bugs, typescript was unable to recognize session persistence properly, which apparently stemmed from missing, bugged, or incomplete definitions within the firebase module when used in expo. I was able to overcome this issue and get the user session state properly functioning. 
