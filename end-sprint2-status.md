@@ -68,6 +68,7 @@ _For each team member, describe what work was done in the past week, how it cont
 _Description of activities in past week and who was involved.  List meetings and their purpose and who attended_
 
 * Working session on the Firebase backend 10/22/2024, Amanda, Siddharth, & Meghana
+* Collaborating on user session & image processing 10/27/2024, Amanda & Siddharth
 
 ## Team Project Decisions:
 
