@@ -50,7 +50,7 @@ _For each team member, describe what work was done in the past week, how it cont
 * **Amanda**: Developed the frontend for user image upload for adding a new item & implemented Cloudinary API to generate URLs for user-uploaded images to be stored in the database. Added additional frontend UI features (including...) during time waiting to work on dependent tasks. 
   * **This coming week:** 
 
-* **Siddharth**: 
+* **Siddharth**: I worked on integrating firebase authentication for our previous sprint's signup and login functionality. Additionally, I worked on creating user session states across app sessions, allowing users to remain logged onto the app even when closing it completely by creating a reusable global user session state to access user information simplifying user session state management throughout the app. Also worked on improving the user signup and login with improved validation checks to prevent incomplete submissions and some other bugs along with working on some UI improvements to the application. 
   * **This coming week:** 
 
 * **Karthik**: 
