@@ -53,10 +53,10 @@ _For each team member, describe what work was done in the past week, how it cont
 * **Siddharth**: I worked on integrating firebase authentication for our previous sprint's signup and login functionality. Additionally, I worked on creating user session states across app sessions, allowing users to remain logged onto the app even when closing it completely by creating a reusable global user session state to access user information simplifying user session state management throughout the app. Also worked on improving the user signup and login with improved validation checks to prevent incomplete submissions and some other bugs along with working on some UI improvements to the application. 
   * **This coming week:** 
 
-* **Karthik**: Worked with Harsha on backend API functionality, collaborated with meghana and harsha on Firebase implementation for authentication and migrating from Spring Security. Contributed to user authentication and backend support for outfit shuffle functionality.
+* **Karthik**: Worked with Harsha on backend API functionality, collaborated with Meghana and Harsha on Firebase implementation for authentication and migrating from Spring Security. Contributed to user authentication and backend support for outfit shuffle functionality.
   * **This coming week:** Focus primarily on enhancing backend support for digital wardrobe features and completing Firebase authentication integration.
 
-* **Meghana**: Worked with Harsha and Karthik on firebase connection and integration on backend. 
+* **Meghana**: Worked with Harsha and Karthik on firebase connection and integration on the backend. Worked with Siddharth on user session data in firebase.  
   * **This coming week:** 
 
 * **Harsha**: Collaborated with Karthik on backend API connections and transitioning authentication from Spring Security to Firebase, including setup for user account creation and improved backend integration.
@@ -68,7 +68,7 @@ _For each team member, describe what work was done in the past week, how it cont
 _Description of activities in past week and who was involved.  List meetings and their purpose and who attended_
 
 * Working session on the Firebase backend 10/22/2024, Amanda, Siddharth, & Meghana
-* Session on implementing firebase & replacing spring security 10/23/2024, Harsha & Karthik
+* Session on implementing firebase & replacing spring security 10/23/2024, Harsha, Meghana & Karthik
 * Collaborating on user session & image processing 10/27/2024, Amanda & Siddharth
 * Collaboration on backend integration 10/29/2024, Karthik, Harsha & Meghana
 
