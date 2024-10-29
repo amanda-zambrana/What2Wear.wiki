@@ -42,7 +42,7 @@ We have already resolved the issue with user session state, now we want to compl
   * **This coming week:** Work on wrapping up the Sprint 2 fallover dependent task, then move into establishing the ability to save shuffled outfits to the user's wardrobe (storing in Firestore database), moving toward creating style boards from there. 
 
 * **Siddharth**: I worked on integrating firebase authentication for our previous sprint's signup and login functionality. Additionally, I worked on creating user session states across app sessions, allowing users to remain logged onto the app even when closing it completely by creating a reusable global user session state to access user information simplifying user session state management throughout the app. Also worked on improving the user signup and login with improved validation checks to prevent incomplete submissions and some other bugs along with working on some UI improvements to the application. 
-  * **This coming week:** 
+  * **This coming week:** This coming week, I'll be working on integrating the weatherAPI into our application. We Will also work on deploying our application to the cloud along with Harsha and Kartik. 
 
 * **Karthik**: Worked with Harsha on backend API functionality, collaborated with Meghana and Harsha on Firebase implementation for authentication and migrating from Spring Security. Contributed to user authentication and backend support for outfit shuffle functionality.
   * **This coming week:** Focus primarily on enhancing backend support for digital wardrobe features and completing Firebase authentication integration.
