@@ -14,7 +14,7 @@ _remove any comments in this markdown file that are italicized._
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
 | User Account Creation, Login / Signup | :green_circle: | 100% |
-| Integration of Authentication with App | :green_circle: | 90% |
+| Integration of Authentication with App | :green_circle: | 100% |
 | Image Upload, Processing, & Storage | :yellow_circle: | 60% |
 | Digital Wardrobe Rendering / Browse Inventory | :yellow_circle: | 10% |
 | Basic Outfit Shuffle | :yellow_circle: | 20% |
