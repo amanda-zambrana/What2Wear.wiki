@@ -68,7 +68,7 @@ _For each team member, describe what work was done in the past week, how it cont
 _Description of activities in past week and who was involved.  List meetings and their purpose and who attended_
 
 * Working session on the Firebase backend 10/22/2024, Amanda, Siddharth, & Meghana
-* Session on converting spring security to firebase 10/23/2024, Harsha & Karthik
+* Session on implementing firebase & replacing spring security 10/23/2024, Harsha & Karthik
 * Collaborating on user session & image processing 10/27/2024, Amanda & Siddharth
 * Collaboration on backend integration 10/29/2024, Karthik, Harsha & Meghana
 
