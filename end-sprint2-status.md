@@ -76,4 +76,4 @@ _Include any decisions that were made which change the project vision, scope, re
 * Increased scope to include usability testing of the front-end GUI.  We realized that this was crucial to make sure that ...
 
 ## Other Comments:
-No other comments
+I faced a surprising amount of trouble integrating the user session state across the application when using expo. Due to vendor bugs, typescript was unable to recognize session persistence properly, which apparently stemmed from missing, bugged, or incomplete definitions within the firebase module when used in expo. 
