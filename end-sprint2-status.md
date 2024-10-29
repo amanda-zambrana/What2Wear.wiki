@@ -56,8 +56,6 @@ We have already resolved the issue with user session state, now we want to compl
 
 ## Team activities:
 
-_Description of activities in past week and who was involved.  List meetings and their purpose and who attended_
-
 * Working session on the Firebase backend 10/22/2024, Amanda, Siddharth, & Meghana
 * Session on implementing firebase & replacing spring security 10/23/2024, Harsha, Meghana & Karthik
 * Collaborating on user session & image processing 10/27/2024, Amanda & Siddharth
