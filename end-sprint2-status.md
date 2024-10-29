@@ -15,8 +15,8 @@ _remove any comments in this markdown file that are italicized._
 | -- | -- | -- |
 | User Account Creation, Login / Signup | :green_circle: | 100% |
 | Integration of Authentication with App | :green_circle: | 100% |
-| Image Upload, Processing, & Storage | :yellow_circle: | 60% |
-| Digital Wardrobe Rendering / Browse Inventory | :yellow_circle: | 10% |
+| Image Upload, Processing, & Storage | :green_circle: | 100% |
+| Digital Wardrobe Rendering / Browse Inventory | :yellow_circle: | 40% |
 | Basic Outfit Shuffle | :yellow_circle: | 20% |
 | Smart Outfit Shuffle | :yellow_circle: | 10% |
 | Outfit Store & Browse in Wardrobe | :yellow_circle: | 15% |
@@ -47,7 +47,7 @@ main goal is to finish the get the time feature.
 ## Individual Team Member Status:
 _For each team member, describe what work was done in the past week, how it contributed to which feature, and what is that team member's planned activities for the upcoming week_
 
-* **Amanda**: Developed the frontend for user image upload for adding a new item & implemented Cloudinary API to generate URLs for user-uploaded images to be stored in the database. Added additional frontend UI features (including...) during time waiting to work on dependent tasks. 
+* **Amanda**: Developed the frontend for user image upload for adding a new item & implemented Cloudinary API to generate URLs for user-uploaded images to be stored in the database. Configured Firestore database. Completed the image processing and storage feature, storage image URLs and their associated details into the firestore database for the specific user. Added additional frontend UI features (including...) during time waiting to work on dependent tasks. 
   * **This coming week:** 
 
 * **Siddharth**: I worked on integrating firebase authentication for our previous sprint's signup and login functionality. Additionally, I worked on creating user session states across app sessions, allowing users to remain logged onto the app even when closing it completely by creating a reusable global user session state to access user information simplifying user session state management throughout the app. Also worked on improving the user signup and login with improved validation checks to prevent incomplete submissions and some other bugs along with working on some UI improvements to the application. 
