@@ -12,7 +12,7 @@
 | User Account Creation, Login / Signup | :green_circle: | 100% |
 | Integration of Authentication with App | :green_circle: | 100% |
 | Image Upload, Processing, & Storage | :green_circle: | 100% |
-| Digital Wardrobe Rendering / Browse Inventory | :yellow_circle: | 40% |
+| Digital Wardrobe Rendering / Browse Inventory | :yellow_circle: | 60% |
 | Basic Outfit Shuffle | :yellow_circle: | 20% |
 | Smart Outfit Shuffle | :yellow_circle: | 10% |
 | Outfit Store & Browse in Wardrobe | :yellow_circle: | 15% |
@@ -63,8 +63,6 @@ We have already resolved the issue with user session state, now we want to compl
 * Sprint 2 retrospective meeting & planning for Sprint 3 10/29/2024, All 
 
 ## Team Project Decisions:
-
-_Include any decisions that were made which change the project vision, scope, requirements or architecture.  Also include rationale for decision_
 
 * No major changes were made to the project during this sprint. 
 
