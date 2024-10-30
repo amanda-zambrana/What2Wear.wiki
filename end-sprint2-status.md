@@ -12,7 +12,7 @@
 | User Account Creation, Login / Signup | :green_circle: | 100% |
 | Integration of Authentication with App | :green_circle: | 100% |
 | Image Upload, Processing, & Storage | :green_circle: | 100% |
-| Digital Wardrobe Rendering / Browse Inventory | :yellow_circle: | 60% |
+| Digital Wardrobe Rendering / Browse Inventory | :green_circle: | 100% |
 | Basic Outfit Shuffle | :yellow_circle: | 20% |
 | Smart Outfit Shuffle | :yellow_circle: | 10% |
 | Outfit Store & Browse in Wardrobe | :yellow_circle: | 15% |
@@ -38,7 +38,7 @@ We have already resolved the issue with user session state, now we want to compl
 
 ## Individual Team Member Status:
 
-* **Amanda**: Developed the frontend for user image upload for adding a new item & implemented Cloudinary API to generate URLs for user-uploaded images to be stored in the database. Configured Firestore database. Completed the image processing and storage feature, storage image URLs and their associated details into the firestore database for the specific user. Added additional frontend UI features (including linking create new outfit button functionalities, implementing the current date on the schedule tab, adding buttons for future filtering on the wardrobe inventory state, and developing search bars for future searching on all 3 states of wardrobe tab) during time waiting to work on dependent tasks. 
+* **Amanda**: Developed the frontend for user image upload for adding a new item & implemented Cloudinary API to generate URLs for user-uploaded images to be stored in the database. Configured Firestore database. Completed the image processing and storage feature, storage image URLs and their associated details into the firestore database for the specific user. Added additional frontend UI features (including linking create new outfit button functionalities, implementing the current date on the schedule tab, adding buttons for future filtering on the wardrobe inventory state, and developing search bars for future searching on all 3 states of wardrobe tab) during time waiting to work on dependent tasks. Also completed the digital wardrobe inventory rendering and browse feature. 
   * **This coming week:** Work on wrapping up the Sprint 2 fallover dependent task, then move into establishing the ability to save shuffled outfits to the user's wardrobe (storing in Firestore database), moving toward creating style boards from there. 
 
 * **Siddharth**: I worked on integrating firebase authentication for our previous sprint's signup and login functionality. Additionally, I worked on creating user session states across app sessions, allowing users to remain logged onto the app even when closing it completely by creating a reusable global user session state to access user information simplifying user session state management throughout the app. Also worked on improving the user signup and login with improved validation checks to prevent incomplete submissions and some other bugs along with working on some UI improvements to the application. 
