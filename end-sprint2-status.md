@@ -13,7 +13,7 @@
 | Integration of Authentication with App | :green_circle: | 100% |
 | Image Upload, Processing, & Storage | :green_circle: | 100% |
 | Digital Wardrobe Rendering / Browse Inventory | :green_circle: | 100% |
-| Basic Outfit Shuffle | :yellow_circle: | 20% |
+| Basic Outfit Shuffle | :yellow_circle: | 30% |
 | Smart Outfit Shuffle | :yellow_circle: | 10% |
 | Outfit Store & Browse in Wardrobe | :yellow_circle: | 15% |
 | Style Boards | :yellow_circle: | 15% |
