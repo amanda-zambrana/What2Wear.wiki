@@ -9,21 +9,33 @@ _remove any comments in this markdown file that are italicized._
 
 **Major Project Feature % completed to date**
 
+*** the state of this table is from end of sprint 2, update to reflect for mid sprint 3 *** 
+
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
-| Getting the time module | :green_circle: | 100% |
-| Time reporting dashboard | :yellow_circle: | 40% |
-| Prediction Module | :yellow_circle: | 15% |
-| Performance testing | :red_circle: | 0% |
-| Integration of authentication with platform | :yellow_circle: | 10% |
-| Full CI/CD implementation to AWS | :red_circle: | 0% |
-| Usability testing | :red_circle: | 0% |
+| User Account Creation, Login / Signup | :green_circle: | 100% |
+| Integration of Authentication with App | :green_circle: | 100% |
+| Image Upload, Processing, & Storage | :green_circle: | 100% |
+| Digital Wardrobe Rendering / Browse Inventory | :green_circle: | 100% |
+| Basic Outfit Shuffle | :yellow_circle: | 30% |
+| Smart Outfit Shuffle | :yellow_circle: | 10% |
+| Outfit Store & Browse in Wardrobe | :yellow_circle: | 15% |
+| Style Boards | :yellow_circle: | 15% |
+| Getting the Weather Module | :red_circle: | 0% |
+| AI Weather Suggestions | :red_circle: | 0% |
+| Outfit Scheduling | :red_circle: | 0% |
+| Cloud Hosting | :red_circle: | 0% |
+| CI/CD implementation with Github Actions | :red_circle: | 0% |
+| |  |  |
+| Performance Testing | :red_circle: | 0% |
+| Usability Testing | :red_circle: | 0% |
+| Reliability Testing | :red_circle: | 0% |
+| Security Testing | :red_circle: | 0% |
 
-## Current Project Status: AMBER
-_give a high level assessment of the status of the project.  Assess the project as either GREEN: all is going as planned, AMBER: there are some concerns with the progress, or technical challenges, or RED: we feel that the project is in trouble.   Describe why you assessed the project the way you did._
 
-Having trouble getting the time module to work.  The API we were depending on is 
-not working as expected.   If we can solve that then we’ll be back on track
+## Current Project Status: GREEN
+
+We completed the fall over task from Sprint 2, and are on track with the development planned for Sprint 3. 
 
 ## Team Goals for the upcoming week: 
 _describe the major goals that the team will focus on for the next week_
@@ -32,28 +44,51 @@ We want to resolve the technical issue with the deployment tool.  Other than tha
 main goal is to finish the get the time feature.  
 
 ## Individual Team Member Status:
-_For each team member, describe what work was done in the past week, how it contributed to which feature, and what is that team member's planned activities for the upcoming week_
 
-* **Frank**: Worked on Building out the automated test pipeline, contributing to the CI/CD feature.  Becoming more familiar with some of the devops tooling. 
-     **This coming week:** compete the testing pipeline 
+* **Amanda**: Completed the basic outfit shuffle feature, fetching categorical items from the users inventory in firestore database. 
+  * **This coming week:** 
 
-* **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
-     **This coming week:** be able to run one full performance test
+* **Siddharth**: 
+  * **This coming week:** 
+
+* **Karthik**:
+  * **This coming week:** 
+
+* **Meghana**:   
+  * **This coming week:** 
+
+* **Harsha**:
+  * **This coming week:** 
 
 
 ## Team activities:
 
 _Description of activities in past week and who was involved.  List meetings and their purpose and who attended_
 
-* Working group meeting 2/14/2022 All, except Chai
-* Pair programming on the reporting dashboard API 2/12, 2/13 Frank & Chai
+* 
 
 ## Team Project Decisions:
 
 _Include any decisions that were made which change the project vision, scope, requirements or architecture.  Also include rationale for decision_
 
-* Increased scope to include usability testing of the front-end GUI.  We realized that this was crucial to make sure that ...
+* decided on a cloud hosting platform for the app… narrowed it down to… testing out a couple of options… 
 
 ## Other Comments:
 _this is anything else to be raised for attention_
 No other comments
+
+
+
+## Team Goals for the upcoming week:  
+
+We have already resolved the issue with user session state, now we want to complete the remaining task from Sprint 2, then begin with the Sprint 3 tasks. In the first week of Sprint 3, we will start with establishing the ability for users to store outfits, then create style boards from there and move into the other tasks including setting up Github Actions, setting up the cloud hosting for the app, and integrating a Weather API. 
+
+
+## Team activities:
+
+* Working session on the Firebase backend 10/22/2024, Amanda, Siddharth, & Meghana
+* Session on implementing firebase & replacing spring security 10/23/2024, Harsha, Meghana & Karthik
+* Collaborating on user session & image processing 10/27/2024, Amanda & Siddharth
+* Collaboration on backend integration 10/29/2024, Karthik, Harsha & Meghana
+* Sprint 2 retrospective meeting & planning for Sprint 3 10/29/2024, All 
+
