@@ -40,8 +40,7 @@ We completed the fall over task from Sprint 2, and are on track with the develop
 ## Team Goals for the upcoming week: 
 _describe the major goals that the team will focus on for the next week_
 
-We want to resolve the technical issue with the deployment tool.  Other than that our 
-main goal is to finish the get the time feature.  
+Over the next week, our major goals include… 
 
 ## Individual Team Member Status:
 
@@ -76,19 +75,3 @@ _Include any decisions that were made which change the project vision, scope, re
 ## Other Comments:
 _this is anything else to be raised for attention_
 No other comments
-
-
-
-## Team Goals for the upcoming week:  
-
-We have already resolved the issue with user session state, now we want to complete the remaining task from Sprint 2, then begin with the Sprint 3 tasks. In the first week of Sprint 3, we will start with establishing the ability for users to store outfits, then create style boards from there and move into the other tasks including setting up Github Actions, setting up the cloud hosting for the app, and integrating a Weather API. 
-
-
-## Team activities:
-
-* Working session on the Firebase backend 10/22/2024, Amanda, Siddharth, & Meghana
-* Session on implementing firebase & replacing spring security 10/23/2024, Harsha, Meghana & Karthik
-* Collaborating on user session & image processing 10/27/2024, Amanda & Siddharth
-* Collaboration on backend integration 10/29/2024, Karthik, Harsha & Meghana
-* Sprint 2 retrospective meeting & planning for Sprint 3 10/29/2024, All 
-
