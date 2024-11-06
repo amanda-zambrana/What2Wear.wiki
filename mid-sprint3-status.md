@@ -39,8 +39,8 @@ Over the next week, our major goals include completing the storage of outfits in
 
 ## Individual Team Member Status:
 
-* **Amanda**: Completed the basic outfit shuffle feature, fetching categorical items from the users inventory in firestore database. Added inventory item names underneath the images on wardrobe tab.
-  * **This coming week:** This week, I will perform a bit more testing with the outfit store feature, and work on completing the Style Boards feature of the application. I will also aid in shared tasks including integrating the CalendarAPI as well as helping with the cloud hosting where necessary. 
+* **Amanda**: Completed the basic outfit shuffle feature, fetching categorical items from the users inventory in firestore database. Added inventory item names underneath the images on wardrobe tab. Almost finished with the outfit storage to the database task. 
+  * **This coming week:** This week, I will perform a bit more testing with the outfit store feature, and work on completing the Style Boards feature of the application. I will also aid in shared tasks including integrating the CalendarAPI as well as helping with the cloud hosting where necessary. With any additional time, I will enhance the features on the frontend for filtering and searching. 
 
 * **Siddharth**: Worked on improving some of the routes between user sessions. 
   * **This coming week:** Will complete integrating weather API into our application. Additionally, will complete sending authenticated requests between the frontend and the backend along with middleware routes for protected access. 
