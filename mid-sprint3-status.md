@@ -1,15 +1,11 @@
 # Project Status Update
 
-_remove any comments in this markdown file that are italicized._
-
 ### Mid of Sprint 3
 ### Date:  11/5/2024
 
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
-
-*** the state of this table is from end of sprint 2, update to reflect for mid sprint 3 *** 
 
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
@@ -21,14 +17,14 @@ _remove any comments in this markdown file that are italicized._
 | Smart Outfit Shuffle | :yellow_circle: | 10% |
 | Outfit Store & Browse in Wardrobe | :yellow_circle: | 75% |
 | Style Boards | :yellow_circle: | 15% |
-| Getting the Weather Module | :red_circle: | 0% |
+| Getting the Weather Module | :yellow_circle: | 15% |
 | AI Weather Suggestions | :red_circle: | 0% |
 | Outfit Scheduling | :red_circle: | 0% |
 | Cloud Hosting | :yellow_circle: | 10% |
 | CI/CD implementation with Github Actions | :yellow_circle: | 10% |
 | |  |  |
 | Performance Testing | :red_circle: | 0% |
-| Usability Testing | :red_circle: | 0% |
+| Usability Testing | :yellow_circle: | 10% |
 | Reliability Testing | :red_circle: | 0% |
 | Security Testing | :red_circle: | 0% |
 
@@ -38,7 +34,6 @@ _remove any comments in this markdown file that are italicized._
 We completed the fall over task from Sprint 2, and are on track with the development planned for Sprint 3. If we continue development in this way, we should be good to complete all issues allocated for this sprint on time. 
 
 ## Team Goals for the upcoming week: 
-_describe the major goals that the team will focus on for the next week_
 
 Over the next week, our major goals include completing the storage of outfits into the firestore database and fetching of them into the development of user style boards. We also plan to complete the setup of Github Actions for CI/CD as well as the setup for our cloud hosting platform. 
 
@@ -62,16 +57,12 @@ Over the next week, our major goals include completing the storage of outfits in
 
 ## Team activities:
 
-_Description of activities in past week and who was involved.  List meetings and their purpose and who attended_
-
 * Full team working session, including discussion and planning for remainder of Sprint 3 11/5, All
+
 
 ## Team Project Decisions:
 
-_Include any decisions that were made which change the project vision, scope, requirements or architecture.  Also include rationale for decision_
-
-* Decided to narrow down our options for cloud hosting of our mobile app to a few options, which we are researching, testing, and evaluating to see which is best-suited for our React Native Expo Mobile application. The options include Vercel and Firebase Hosting. 
+* Decided to narrow down our options for cloud hosting of our mobile app to a few options, which we are researching, testing, and evaluating to see which is best-suited for our React Native Expo Mobile application. The options include Vercel, Firebase Hosting, and Expo EAS with possible connection to Firebase app distribution. 
 
 ## Other Comments:
-_this is anything else to be raised for attention_
 No other comments
