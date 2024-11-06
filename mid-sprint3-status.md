@@ -40,7 +40,7 @@ Over the next week, our major goals include completing the storage of outfits in
 ## Individual Team Member Status:
 
 * **Amanda**: Completed the basic outfit shuffle feature, fetching categorical items from the users inventory in firestore database. 
-  * **This coming week:** 
+  * **This coming week:** This week, I will perform a bit more testing with the outfit store feature, and work on completing the Style Boards feature of the application. I will also aid in shared tasks including integrating the CalendarAPI as well as helping with the cloud hosting where necessary. 
 
 * **Siddharth**: Worked on improving some of the routes between user sessions. 
   * **This coming week:** Will complete integrating weather API into our application. Additionally, will complete sending authenticated requests between the frontend and the backend along with middleware routes for protected access. 
