@@ -49,7 +49,7 @@ Over the next week, our major goals include completing the storage of outfits in
   * **This coming week:** 
 
 * **Meghana**:   Worked on Backend Authentication and CI/CD.
-  * **This coming week:** Will complete Backend Authentication and CI/CD. Additionally, will complete sending authenticated requests between the frontend and the backend. 
+  * **This coming week:** Will complete Backend Authentication, Calender API and CI/CD. Additionally, will complete sending authenticated requests between the frontend and the backend. 
 
 * **Harsha**:
   * **This coming week:** 
