@@ -48,7 +48,7 @@ We have already resolved the issue with user session state, now we want to compl
   * **This coming week:** Focus primarily on enhancing backend support for digital wardrobe features and completing Firebase authentication integration.
 
 * **Meghana**: Worked with Harsha and Karthik on firebase connection and integration on the backend. Worked with Siddharth on user session data in firebase.  
-  * **This coming week:** Creating CI/CD and 
+  * **This coming week:** Creating CI/CD and implementing calendar API
 
 * **Harsha**: Collaborated with Karthik on backend API connections and transitioning authentication from Spring Security to Firebase, including setup for user account creation and improved backend integration.
   * **This coming week:**  Continue building out backend support for digital wardrobe features and finalize Firebase integration.
