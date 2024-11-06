@@ -45,14 +45,14 @@ Over the next week, our major goals include completing the storage of outfits in
 * **Siddharth**: Worked on improving some of the routes between user sessions. 
   * **This coming week:** Will complete integrating weather API into our application. Additionally, will complete sending authenticated requests between the frontend and the backend along with middleware routes for protected access. 
 
-* **Karthik**:
-  * **This coming week:** 
+* **Karthik**: Explored hosting options for our app and conducted research on Vercel, assessing its suitability for our deployment needs along with Harsha.
+  * **This coming week:** Will focus on implementing cloud hosting for the application and continue working on connecting the frontend and backend, especially enhancing the integration of Firebase with the backend APIs.
 
 * **Meghana**:   Worked on Backend Authentication and CI/CD.
   * **This coming week:** Will complete Backend Authentication, Calender API and CI/CD. Additionally, will complete sending authenticated requests between the frontend and the backend. 
 
-* **Harsha**:
-  * **This coming week:** 
+* **Harsha**: Along with Karthik, I investigated hosting platforms, particularly focusing on Vercel.
+  * **This coming week:** Will assist in setting up cloud hosting and further refine the backend functionalities, including addressing any outstanding issues with backend API connections and working on the implementation of the weather module.
 
 
 ## Team activities:
