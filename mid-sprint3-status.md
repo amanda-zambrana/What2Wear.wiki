@@ -16,12 +16,12 @@
 | Basic Outfit Shuffle | :green_circle: | 100% |
 | Smart Outfit Shuffle | :yellow_circle: | 10% |
 | Outfit Store & Browse in Wardrobe | :yellow_circle: | 75% |
-| Style Boards | :yellow_circle: | 15% |
+| Style Boards | :yellow_circle: | 25% |
 | Getting the Weather Module | :yellow_circle: | 15% |
 | AI Weather Suggestions | :red_circle: | 0% |
 | Outfit Scheduling | :red_circle: | 0% |
-| Cloud Hosting | :yellow_circle: | 10% |
-| CI/CD implementation with Github Actions | :yellow_circle: | 10% |
+| Cloud Hosting | :yellow_circle: | 20% |
+| CI/CD implementation with Github Actions | :yellow_circle: | 25% |
 | |  |  |
 | Performance Testing | :red_circle: | 0% |
 | Usability Testing | :yellow_circle: | 10% |
