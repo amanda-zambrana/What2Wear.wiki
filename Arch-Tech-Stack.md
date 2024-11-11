@@ -1,11 +1,9 @@
 ## Frontend (Mobile Application) 
 * **Framework** - React Native (Expo App)
-* **UI Library** - React Native Paper or Material-UI for React Native
 
 ## Backend 
 * **Language** - Java
-* **Server** - Express.js (TypeScript for high scalability) 
-* **Database** - MySQL (for storing users' clothing inventory, preferences, and weather data) 
+* **Database** - Firebase (for storing users' accounts, clothing inventory, preferences, and weather data, etc.) 
 
 ## AI/ML Components 
 * **Outfit Matching** - Use pre-trained fashion models from a platform like Hugging Face or OpenAPI for style suggestions
@@ -18,11 +16,11 @@
 
 ## Cloud Infrastructure 
 * **CI/CD** - GitHub Actions for automating build, test, and deployment
-* **Cloud Hosting** - Azure, AWS or GCP for hosting the backend, database, and AI services
+* **Cloud Hosting** - Expo's EAS (Expo Application Services) in collaboration with Firebase App Distribution 
 * **Cloud Storage** - Firebase cloud for storing user data 
 
 ## User Authorization & Authentication
-* **Auth0 or JWT (JSON Web Tokens)** - for custom setup of authentication in Node.js backend 
+* **Auth0 or JWT (JSON Web Tokens)** - for custom setup of authentication in Firebase backend 
 
 ***
 
