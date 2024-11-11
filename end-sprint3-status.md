@@ -18,16 +18,16 @@ _***Be sure to update the table below with everyone's progress up to end of spri
 | Digital Wardrobe Rendering / Browse Inventory | :green_circle: | 100% |
 | Basic Outfit Shuffle | :green_circle: | 100% |
 | Smart Outfit Shuffle | :yellow_circle: | 10% |
-| Outfit Store & Browse in Wardrobe | :yellow_circle: | 75% |
-| Style Boards | :yellow_circle: | 25% |
+| Outfit Store & Browse in Wardrobe | :green_circle: | 100% |
+| Style Boards | :yellow_circle: | 30% |
 | Getting the Weather Module | :yellow_circle: | 15% |
 | AI Weather Suggestions | :red_circle: | 0% |
-| Outfit Scheduling | :red_circle: | 0% |
+| Outfit Scheduling | :yellow_circle: | 20% |
 | Cloud Hosting | :yellow_circle: | 20% |
 | CI/CD implementation with Github Actions | :yellow_circle: | 25% |
 | |  |  |
 | Performance Testing | :red_circle: | 0% |
-| Usability Testing | :yellow_circle: | 10% |
+| Usability Testing | :yellow_circle: | 15% |
 | Reliability Testing | :red_circle: | 0% |
 | Security Testing | :red_circle: | 0% |
 
