@@ -19,7 +19,7 @@ _***Be sure to update the table below with everyone's progress up to end of spri
 | Basic Outfit Shuffle | :green_circle: | 100% |
 | Smart Outfit Shuffle | :yellow_circle: | 10% |
 | Outfit Store & Browse in Wardrobe | :green_circle: | 100% |
-| Style Boards | :yellow_circle: | 30% |
+| Style Boards | :yellow_circle: | 80% |
 | Getting the Weather Module | :yellow_circle: | 15% |
 | AI Weather Suggestions | :red_circle: | 0% |
 | Outfit Scheduling | :yellow_circle: | 20% |
@@ -48,8 +48,9 @@ FROM LAST WEEK's MID-SPrint 3 ::: Over the next week, our major goals include co
 
 ## Individual Team Member Status:
 
-* **Amanda**: Completed the outfit storage to the database task, including fetching the outfits and populating the "Outfits" view of the Wardrobe tab. Implemented the calendar feature on the Schedule tab, allowing users to see the current month and scroll forward/backward to view other months. 
-  * **This coming week:** (((this was from last week's mid-sprint 3, edit and update)))This week, I will perform a bit more testing with the outfit store feature, and work on completing the Style Boards feature of the application. I will also aid in shared tasks including integrating the CalendarAPI as well as helping with the cloud hosting where necessary. With any additional time, I will enhance the features on the frontend for filtering and searching. 
+* **Amanda**: Completed the outfit storage to the database task, including fetching the outfits and populating the "Outfits" view of the Wardrobe tab. Completed the Style Board feature including creation of new style
+boards, customization, storing to DB, and fetch/populating the “Style Boards” tab on the wardrobe screen. Implemented the calendar feature on the Schedule tab, allowing users to see the current month and scroll forward/backward to view other months. 
+  * **This coming week:** This week, I will implement the outfit scheduling feature where users can pin outfits to specific dates on their calendar. I will also conduct code refactoring, add enhancements and additional functionality to the UI (including function to filtering buttons, search bars, etc.), and begin working on the Smart AI shuffle feature. 
 
 * **Siddharth**: 
   * **This coming week:** 
