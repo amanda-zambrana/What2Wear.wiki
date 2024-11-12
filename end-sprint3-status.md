@@ -19,23 +19,22 @@ _***Be sure to update the table below with everyone's progress up to end of spri
 | Basic Outfit Shuffle | :green_circle: | 100% |
 | Smart Outfit Shuffle | :yellow_circle: | 10% |
 | Outfit Store & Browse in Wardrobe | :green_circle: | 100% |
-| Style Boards | :yellow_circle: | 80% |
-| Getting the Weather Module | :yellow_circle: | 15% |
+| Style Boards | :yellow_circle: | 90% |
+| Getting the Weather Module | :yellow_circle: | 75% |
 | AI Weather Suggestions | :red_circle: | 0% |
 | Outfit Scheduling | :yellow_circle: | 20% |
-| Cloud Hosting | :yellow_circle: | 20% |
-| CI/CD implementation with Github Actions | :yellow_circle: | 25% |
+| Cloud Hosting | :yellow_circle: | 50% |
+| CI/CD implementation with Github Actions | :yellow_circle: | 75% |
 | |  |  |
 | Performance Testing | :red_circle: | 0% |
 | Usability Testing | :yellow_circle: | 15% |
 | Reliability Testing | :red_circle: | 0% |
 | Security Testing | :red_circle: | 0% |
 
-## Current Project Status: AMBER
+## Current Project Status: GREEN
 _give a high level assessment of the status of the project.  Assess the project as either GREEN: all is going as planned, AMBER: there are some concerns with the progress, or technical challenges, or RED: we feel that the project is in trouble.   Describe why you assessed the project the way you did._
 
-Having trouble getting the time module to work.  The API we were depending on is 
-not working as expected.   If we can solve that then we’ll be back on track
+On track with Sprint 3 development...
 
 
 ## Team Goals for the upcoming week: 
@@ -69,9 +68,8 @@ boards, customization, storing to DB, and fetch/populating the “Style Boards�
 
 _Description of activities in past week and who was involved.  List meetings and their purpose and who attended_
 
-* Working group meeting 2/14/2022 All, except Chai
-* Pair programming on the reporting dashboard API 2/12, 2/13 Frank & Chai
-* Full team working session, including discussion and planning for remainder of Sprint 3 11/5, All
+* Pair programming on cloud hosting 11/11, Karthik & Harsha
+* Full team working session, including discussion and planning for remainder of Sprint 3 11/12, All
 
 
 ## Team Project Decisions:
@@ -82,5 +80,4 @@ _Include any decisions that were made which change the project vision, scope, re
 
 
 ## Other Comments:
-_this is anything else to be raised for attention_
 No other comments
