@@ -1,4 +1,4 @@
-# Testing Plans 
+# Testing Results
 
 ## Performance Testing 
 *Main Goal:* Ensure the app performs well under various conditions. 
