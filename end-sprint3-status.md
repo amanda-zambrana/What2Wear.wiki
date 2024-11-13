@@ -16,8 +16,8 @@
 | Smart Outfit Shuffle | :yellow_circle: | 10% |
 | Outfit Store & Browse in Wardrobe | :green_circle: | 100% |
 | Style Boards | :yellow_circle: | 90% |
-| Getting the Weather Module | :yellow_circle: | 75% |
-| AI Weather Suggestions | :red_circle: | 0% |
+| Getting the Weather Module | :green_circle: | 100% |
+| AI Weather Suggestions | :yellow_circle: | 10% |
 | Outfit Scheduling | :yellow_circle: | 20% |
 | Cloud Hosting | :yellow_circle: | 50% |
 | CI/CD implementation with Github Actions | :yellow_circle: | 75% |
@@ -33,12 +33,8 @@ We have completed all of the tasks designated for Sprint 3, with the exception o
 
 
 ## Team Goals for the upcoming week: 
-_describe the major goals that the team will focus on for the next week_
 
-We want to resolve the technical issue with the deployment tool.  Other than that our 
-main goal is to finish the get the time feature.  
-
-FROM LAST WEEK's MID-SPrint 3 ::: Over the next week, our major goals include completing the storage of outfits into the firestore database and fetching of them into the development of user style boards. We also plan to complete the setup of Github Actions for CI/CD as well as the setup for our cloud hosting platform. 
+Over the next week, we will begin by polishing up the Github Actions as well as the cloud hosting tasks such that everything is running smoothly. Our major goals include starting development on the final main features including the AI smart shuffle as well as weather-based AI suggestions, and outfit scheduling. We also plan to conduct testing (usability, performance, reliability, and security), bug fixes, and overall enhancements to the user interface (including enhancements made as a result of user testing feedback). 
 
 
 ## Individual Team Member Status:
@@ -62,15 +58,11 @@ boards, customization, storing to DB, and fetch/populating the â€œStyle Boardsâ€
 
 ## Team activities:
 
-_Description of activities in past week and who was involved.  List meetings and their purpose and who attended_
-
 * Pair programming on cloud hosting 11/11, Karthik & Harsha
 * Full team working session, including discussion and planning for remainder of Sprint 3 11/12, All
 
 
 ## Team Project Decisions:
-
-_Include any decisions that were made which change the project vision, scope, requirements or architecture.  Also include rationale for decision_
 
 * Decided to choose Expo's EAS (Expo Application Services) in collaboration with Firebase App Distribution for the cloud hosting tools for our React Native Expo mobile application. The tech stack wiki page has been updated as well to reflect this decision. 
 
