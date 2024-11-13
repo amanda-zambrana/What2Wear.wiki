@@ -32,9 +32,8 @@ _***Be sure to update the table below with everyone's progress up to end of spri
 | Security Testing | :red_circle: | 0% |
 
 ## Current Project Status: GREEN
-_give a high level assessment of the status of the project.  Assess the project as either GREEN: all is going as planned, AMBER: there are some concerns with the progress, or technical challenges, or RED: we feel that the project is in trouble.   Describe why you assessed the project the way you did._
 
-On track with Sprint 3 development...
+We have completed all of the tasks designated for Sprint 3, with the exception of some additional work needed to polish up the Github Actions task as well as the cloud hosting task. We are evaluating the project status as GREEN despite that these two tasks need slight polishing to complete because we are very confident that they will be complete early into Sprint 4, and will not interfere with the development of the remaining tasks for the project which are planned for Sprint 4. 
 
 
 ## Team Goals for the upcoming week: 
@@ -44,6 +43,7 @@ We want to resolve the technical issue with the deployment tool.  Other than tha
 main goal is to finish the get the time feature.  
 
 FROM LAST WEEK's MID-SPrint 3 ::: Over the next week, our major goals include completing the storage of outfits into the firestore database and fetching of them into the development of user style boards. We also plan to complete the setup of Github Actions for CI/CD as well as the setup for our cloud hosting platform. 
+
 
 ## Individual Team Member Status:
 
