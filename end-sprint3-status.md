@@ -51,8 +51,8 @@ FROM LAST WEEK's MID-SPrint 3 ::: Over the next week, our major goals include co
 boards, customization, storing to DB, and fetch/populating the “Style Boards” tab on the wardrobe screen. Implemented the calendar feature on the Schedule tab, allowing users to see the current month and scroll forward/backward to view other months. 
   * **This coming week:** This week, I will implement the outfit scheduling feature where users can pin outfits to specific dates on their calendar. I will also conduct code refactoring, add enhancements and additional functionality to the UI (including function to filtering buttons, search bars, etc.), and begin working on the Smart AI shuffle feature. 
 
-* **Siddharth**: 
-  * **This coming week:** 
+* **Siddharth**: Completed openweathermap API integration with our application to display real-time weather information based on the user's location. Our application now uses the latitude and the longitude from the device's location service and displays weather information alongside the user's city. 
+  * **This coming week:** Will finish integrating smart ai-assistant that gives suggestions to users based on current weather information. Currently working on it now moreover, resolving some bugs related to openweathermap, particularly with fetching real-time weather information as the free tier only allows 60 api calls per minute. Additionally, will work on integrating the smart calendar feature for our application alongside improving the UX/UI module of our application, conducting testing, and finishing up the rest of the assigned user stories. 
 
 * **Karthik**: 
   * **This coming week:** 
