@@ -1,14 +1,10 @@
 # Project Status Update
 
-_remove any comments in this markdown file that are italicized._
-
 ### End of Sprint 3
 ### Date:  11/13/2024
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
-
-_***Be sure to update the table below with everyone's progress up to end of sprint 3_
 
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
