@@ -54,14 +54,14 @@ boards, customization, storing to DB, and fetch/populating the “Style Boards�
 * **Siddharth**: Completed openweathermap API integration with our application to display real-time weather information based on the user's location. Our application now uses the latitude and the longitude from the device's location service and displays weather information alongside the user's city. 
   * **This coming week:** Will finish integrating smart ai-assistant that gives suggestions to users based on current weather information. Currently working on it now moreover, resolving some bugs related to openweathermap, particularly with fetching real-time weather information as the free tier only allows 60 api calls per minute. Additionally, will work on integrating the smart calendar feature for our application alongside improving the UX/UI module of our application, conducting testing, and finishing up the rest of the assigned user stories. 
 
-* **Karthik**: 
-  * **This coming week:** 
+* **Karthik**: Along with Harsha, worked on deploying our application on Expo EAS. This included configuring the necessary environment settings and ensuring smooth integration with our existing Firebase setup.
+  * **This coming week:** Will focus on refining backend features and assist with bug fixes, performance testing, and reliability testing.
 
 * **Meghana**: 
   * **This coming week:** 
 
-* **Harsha**: 
-  * **This coming week:** 
+* **Harsha**: Collaborated with Karthik on the deployment process, successfully hosting the application on Expo EAS. He also contributed to resolving some connectivity issues that arose during the integration with Firebase.
+  * **This coming week:** Will work on resolving any deployment issues that arise, as well as focus on bug fixes, performance testing, and reliability testing to ensure the app’s stability.
 
 
 ## Team activities:
