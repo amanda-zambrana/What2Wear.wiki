@@ -19,7 +19,7 @@
 | Getting the Weather Module | :green_circle: | 100% |
 | AI Weather Suggestions | :yellow_circle: | 10% |
 | Outfit Scheduling | :yellow_circle: | 20% |
-| Cloud Hosting | :yellow_circle: | 50% |
+| Cloud Hosting | :yellow_circle: | 75% |
 | CI/CD implementation with Github Actions | :yellow_circle: | 75% |
 | |  |  |
 | Performance Testing | :yellow_circle: | 10% |
@@ -52,7 +52,7 @@ boards, customization, storing to DB, and fetch/populating the “Style Boards�
 * **Meghana**: 
   * **This coming week:** 
 
-* **Harsha**: Collaborated with Karthik on the deployment process, successfully hosting the application on Expo EAS. He also contributed to resolving some connectivity issues that arose during the integration with Firebase.
+* **Harsha**: Collaborated with Karthik on the deployment process,hosting the application on Expo EAS. We haven’t fully completed the hosting yet due to these challenges, I’m actively working on resolving them to move the deployment forward.
   * **This coming week:** Will work on resolving any deployment issues that arise, as well as focus on bug fixes, performance testing, and reliability testing to ensure the app’s stability.
 
 
