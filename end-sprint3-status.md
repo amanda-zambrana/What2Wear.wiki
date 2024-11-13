@@ -15,7 +15,7 @@
 | Basic Outfit Shuffle | :green_circle: | 100% |
 | Smart Outfit Shuffle | :yellow_circle: | 10% |
 | Outfit Store & Browse in Wardrobe | :green_circle: | 100% |
-| Style Boards | :yellow_circle: | 90% |
+| Style Boards | :green_circle: | 100% |
 | Getting the Weather Module | :green_circle: | 100% |
 | AI Weather Suggestions | :yellow_circle: | 10% |
 | Outfit Scheduling | :yellow_circle: | 20% |
