@@ -3,29 +3,17 @@
 In this sprint, we will be focusing on completing development of our key features, as well as conducting testing, bug fixes & code refactoring, and UI enhancements. Completion of the main application features will include completing the AI smart shuffle, weather-based AI outfit styling suggestions, and outfit scheduling. Below are more details on the implementation of the key features that we will be implementing in this sprint, as well as the other major issues to be worked on in this sprint--our final sprint to bring the application development to a close and produce a finished product. 
 
 ## Developing AI Smart Shuffle
-* 
+* Introducing artificial intelligence to develop an enhanced version of our basic outfit shuffle'
+* The AI will have access to the user's wardrobe inventory and will generate coordinated outfits based on them
+* This task will include development of the feature along with the adding of functionality to the accompanying buttons on the "Smart Shuffle" tab of the Style screen 
 
 ## Developing Weather-based AI Outfit Suggestions
-* 
+* Furthering the use of WeatherAPI with artificial intelligence in order to provide AI-powered outfit suggestions based on the user's local weather
+* For example, if the AI detects that rain is in the forecast for their location, it will suggest that they wear a jacket today
 
 ## Developing Outfit Scheduling 
-* 
-
-
-
-## Completing the Basic Outfit Features
-* Completing the fall-over sprint 2 task of basic outfit shuffle
-* Move into establishing the ability for users to store their outfits to be browsed in their wardrobe tab 
-* Retrieve the user's outfits and display them on the "outfits" state of the wardrobe tab
-
-## Developing Style Boards
-* Allow users to create a new style board and choose from their stored outfits to add to the board
-* Allow users to give a custom name to their boards
-* Retrieve the user's style boards to be browsed in the "Style Boards" tab of their digital wardrobe 
-
-## Integrate a Weather API 
-* Integrate a Weather API to fetch the local weather from the user's location 
-* Display the user's local weather on the home tab of the UI
+* Allow users to select any date on their calendar on the schedule tab and choose from their stored outfits to pin any outfit to the selected date
+* Scheduled outfits will remain pinned on the specific date onto the user's calendar such that when they click on that date, they can see the outfit that they planned for that particular day. 
 
 ***
 
