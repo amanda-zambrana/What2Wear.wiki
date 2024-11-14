@@ -49,7 +49,7 @@ boards, customization, storing to DB, and fetch/populating the “Style Boards�
 * **Karthik**: Along with Harsha, worked on deploying our application on Expo EAS. This included configuring the necessary environment settings and ensuring smooth integration with our existing Firebase setup.
   * **This coming week:** Will focus on refining backend features and assist with bug fixes, performance testing, and reliability testing.
 
-* **Meghana**: 
+* **Meghana**: Worked on CI/CD. Created expo CLI in github.
   * **This coming week:** 
 
 * **Harsha**: Collaborated with Karthik on the deployment process,hosting the application on Expo EAS. We haven’t fully completed the hosting yet due to these challenges, I’m actively working on resolving them to move the deployment forward.
