@@ -50,7 +50,7 @@ boards, customization, storing to DB, and fetch/populating the “Style Boards�
   * **This coming week:** Will focus on refining backend features and assist with bug fixes, performance testing, and reliability testing.
 
 * **Meghana**: Worked on CI/CD. Created expo CLI in github.
-  * **This coming week:** 
+  * **This coming week:** This week, I will implement the develop outfit scheduling, testing and CI/CD
 
 * **Harsha**: Collaborated with Karthik on the deployment process,hosting the application on Expo EAS. We haven’t fully completed the hosting yet due to these challenges, I’m actively working on resolving them to move the deployment forward.
   * **This coming week:** Will work on resolving any deployment issues that arise, as well as focus on bug fixes, performance testing, and reliability testing to ensure the app’s stability.
