@@ -36,17 +36,12 @@ We are on track with the development of the tasks allocated for Sprint 4, and fo
 
 ## Team Goals for the upcoming week: 
 
-Over the next week, 
-
-Over the next week, we will begin by polishing up the Github Actions as well as the cloud hosting tasks such that everything is running smoothly. Our major goals include starting development on the final main features including the AI smart shuffle as well as weather-based AI suggestions, and outfit scheduling. We also plan to conduct testing (usability, performance, reliability, and security), bug fixes, and overall enhancements to the user interface (including enhancements made as a result of user testing feedback). 
-
+Over the next week, we will continue working on the main features to be completed during this sprint (AI smart shuffling, weather-based outfit suggestions, and outfit scheduling). We also plan to complete the cloud hosting of the application and polish up the CI/CD through Github Actions. We will also continue testing (reliability, usability, performance, and security), bug fixes, and UI/UX enhancements. 
 
 ## Individual Team Member Status:
 
-* **Amanda**: 
-  * **This coming week:** This week, I will continue working on the AI outfit shuffling feature, 
-
-This week, I will implement the outfit scheduling feature where users can pin outfits to specific dates on their calendar. I will also conduct code refactoring, add enhancements and additional functionality to the UI (including function to filtering buttons, search bars, etc.), and begin working on the Smart AI shuffle feature. 
+* **Amanda**: This past week, I began working on the AI smart shuffle feature, extended the work from Sprint 3 that I did with bringing in the calendar in order to start development of the outfit scheduling feature, and did some code refactoring on three of the four main TypeScript files for the frontend.
+  * **This coming week:** This week, I will continue working on the AI outfit shuffling feature as well as the outfit shuffling feature. I will also add UI/UX enhancements and additional functionality and filtering to increase the frontend features. I also plan to conduct usability testing by testing the application with multiple real human users, collecting their feedback for future evaluation and implementation. 
 
 * **Siddharth**: 
   * **This coming week:** 
