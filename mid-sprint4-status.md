@@ -41,8 +41,8 @@ Over the next week, we will continue working on the main features to be complete
 * **Amanda**: This past week, I began working on the AI smart shuffle feature, extended the work from Sprint 3 that I did with bringing in the calendar in order to start development of the outfit scheduling feature, and did some code refactoring on three of the four main TypeScript files for the frontend.
   * **This coming week:** This week, I will continue working on the AI outfit shuffling feature as well as the outfit shuffling feature. I will also add UI/UX enhancements and additional functionality and filtering to increase the frontend features. I also plan to conduct usability testing by testing the application with multiple real human users, collecting their feedback for future evaluation and implementation. 
 
-* **Siddharth**: 
-  * **This coming week:** 
+* **Siddharth**: Continued working on AI integration for weather-based recommendations. 
+  * **This coming week:** Will complete the integration by the end of this week as well as work on the calendar outfit scheduling feature. Will rework some code to account for better performance to suit performance testing and complete security testing. Finally, will work on fixing some visual bugs that are in the application. 
 
 * **Karthik**: 
   * **This coming week:** 
