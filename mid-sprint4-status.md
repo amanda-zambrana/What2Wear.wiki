@@ -44,14 +44,14 @@ Over the next week, we will continue working on the main features to be complete
 * **Siddharth**: Continued working on AI integration for weather-based recommendations. 
   * **This coming week:** Will complete the integration by the end of this week as well as work on the calendar outfit scheduling feature. Will rework some code to account for better performance to suit performance testing and complete security testing. Finally, will work on fixing some visual bugs that are in the application. 
 
-* **Karthik**: 
-  * **This coming week:** 
+* **Karthik**: Completed hosting the app on Expo EAS, collaborating with Harsha to ensure smooth deployment and setup. Began writing unit tests for backend modules using JUnit to verify functionality and stability. Worked on resolving minor issues with the backend API integrations.
+  * **This coming week:** Continue working on unit testing for backend modules. Assist with bug fixes discovered during performance testing. Focus on backend optimization to improve reliability and scalability.
 
 * **Meghana**: 
   * **This coming week:** 
 
-* **Harsha**: 
-  * **This coming week:** 
+* **Harsha**:  Alongside Karthik, successfully hosted the app on Expo EAS. Focused on backend testing by implementing JUnit unit tests. Addressed some performance issues related to the API response time for weather data integration.
+  * **This coming week:**  Complete all unit tests for the backend APIs and begin integration testing. Address any bugs identified during the testing process. Assist with reliability and performance testing efforts. 
 
 
 ## Team activities:
