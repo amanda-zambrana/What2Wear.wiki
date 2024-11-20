@@ -22,10 +22,10 @@
 | Cloud Hosting | :yellow_circle: | 85% |
 | CI/CD implementation with Github Actions | :yellow_circle: | 85% |
 | |  |  |
-| Performance Testing | :yellow_circle: | 10% |
+| Performance Testing | :yellow_circle: | 30% |
 | Usability Testing | :yellow_circle: | 25% |
-| Reliability Testing | :yellow_circle: | 10% |
-| Security Testing | :yellow_circle: | 10% |
+| Reliability Testing | :yellow_circle: | 15% |
+| Security Testing | :yellow_circle: | 15% |
 
 ## Current Project Status: GREEN
 
