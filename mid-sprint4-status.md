@@ -6,8 +6,6 @@
 
 **Major Project Feature % completed to date**
 
-*** this is from end-sprint-3, make sure to update according to everyone's progress
-
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
 | User Account Creation, Login / Signup | :green_circle: | 100% |
@@ -19,13 +17,13 @@
 | Outfit Store & Browse in Wardrobe | :green_circle: | 100% |
 | Style Boards | :green_circle: | 100% |
 | Getting the Weather Module | :green_circle: | 100% |
-| AI Weather Suggestions | :yellow_circle: | 10% |
+| AI Weather Suggestions | :yellow_circle: | 50% |
 | Outfit Scheduling | :yellow_circle: | 40% |
-| Cloud Hosting | :yellow_circle: | 75% |
-| CI/CD implementation with Github Actions | :yellow_circle: | 75% |
+| Cloud Hosting | :yellow_circle: | 85% |
+| CI/CD implementation with Github Actions | :yellow_circle: | 85% |
 | |  |  |
 | Performance Testing | :yellow_circle: | 10% |
-| Usability Testing | :yellow_circle: | 15% |
+| Usability Testing | :yellow_circle: | 25% |
 | Reliability Testing | :yellow_circle: | 10% |
 | Security Testing | :yellow_circle: | 10% |
 
@@ -63,7 +61,7 @@ Over the next week, we will continue working on the main features to be complete
 
 ## Team Project Decisions:
 
-* Decided to choose Expo's EAS (Expo Application Services) in collaboration with Firebase App Distribution for the cloud hosting tools for our React Native Expo mobile application. The tech stack wiki page has been updated as well to reflect this decision. 
+* No major decisions were made for the project for this Sprint so far. 
 
 
 ## Other Comments:
