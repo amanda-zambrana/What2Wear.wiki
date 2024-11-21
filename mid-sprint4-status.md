@@ -47,8 +47,8 @@ Over the next week, we will continue working on the main features to be complete
 * **Karthik**: Completed hosting the app on Expo EAS, collaborating with Harsha and meghana to ensure smooth deployment and setup. Began writing unit tests for backend modules using JUnit to verify functionality and stability. Worked on resolving minor issues with the backend API integrations.
   * **This coming week:** Continue working on unit testing for backend modules. Assist with bug fixes discovered during performance testing. Focus on backend optimization to improve reliability and scalability.
 
-* **Meghana**: Completed hosting the app on Expo EAS, collaborating with Harsha and karthik to ensure smooth deployment and setup. Focused on Git actions and git eas CLi. Began writing unit tests for backend modules using JUnit to verify functionality and stability.
-  * **This coming week:** Continue working on unit testing for backend modules. Assist with bug fixes discovered during performance testing. Focus on backend optimization to improve reliability and scalability.
+* **Meghana**: Completed hosting the app on Expo EAS, collaborating with Harsha and karthik to ensure smooth deployment and setup. Focused on Git actions and git eas CLi. Began writing unit tests for backend modules using JUnit to verify functionality and stability, Jest for frontend.
+  * **This coming week:** Continue working on unit testing for backend modules Jest for frontend. Assist with bug fixes discovered during performance testing. Focus on backend optimization to improve reliability and scalability.
 
 * **Harsha**:  Alongside Karthik and meghana, successfully hosted the app on Expo EAS. Focused on backend testing by implementing JUnit unit tests. Addressed some performance issues related to the API response time for weather data integration.
   * **This coming week:**  Complete all unit tests for the backend APIs and begin integration testing. Address any bugs identified during the testing process. Assist with reliability and performance testing efforts. 
