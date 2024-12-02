@@ -74,7 +74,7 @@ Completed the outfit shuffling feature, allowing users to pin outfits to particu
 
 _Include any decisions that were made which change the project vision, scope, requirements or architecture.  Also include rationale for decision_
 
-* Decided to develop the Smart Shuffle feature using rule-based AI. This decision was made as a result of issues implementing free tier versions of predefined APIs such as Fashion AI API. In the interest of time for project development, we decided to implement the feature using rule-based AI for smart outfit shuffling. The technology stack has been updated accordingly. 
+* Decided to develop the Smart Shuffle feature using rule-based AI. This decision was made as a result of issues implementing free tier versions of predefined APIs such as Fashion AI API. In the interest of time for project development, we decided to implement the feature using rule-based AI for smart outfit shuffling (this could be changed in potential future development). The technology stack has been updated accordingly. 
 
 ## Other Comments:
 _this is anything else to be raised for attention_
