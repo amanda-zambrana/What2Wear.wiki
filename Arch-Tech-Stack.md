@@ -6,8 +6,9 @@
 * **Database** - Firebase (for storing users' accounts, clothing inventory, preferences, and weather data, etc.) 
 
 ## AI/ML Components 
-* **Outfit Matching** - Use pre-trained fashion models from a platform like Hugging Face or OpenAPI for style suggestions
+* **Smart Shuffle Outfit Matching** - Used custom rule-based AI that we designed to generate outfit suggestions based on predefined rules and logic.
 * **Weather Data Integration** - OpenWeatherMap API or WeatherAPI to fetch real-time local weather data. AI model can use the weather data as input for suggesting temperature- and weather-appropriate clothing. 
+* **Smart Weather-Based Styling Suggestions and Chat** - 
 
 ## Imaging Tools
 * **Camera / Photo Library Access** - Integrate native camera features to allow users to take pictures of their clothing in the app or upload photos from their library
