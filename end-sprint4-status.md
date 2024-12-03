@@ -22,7 +22,7 @@ _remove any comments in this markdown file that are italicized._
 | Style Boards | :green_circle: | 100% |
 | Getting the Weather Module | :green_circle: | 100% |
 | AI Weather Suggestions | :yellow_circle: | 50% |
-| Outfit Scheduling | :yellow_circle: | 80% |
+| Outfit Scheduling | :green_circle: | 100% |
 | Cloud Hosting | :yellow_circle: | 85% |
 | CI/CD implementation with Github Actions | :yellow_circle: | 85% |
 | |  |  |
