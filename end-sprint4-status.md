@@ -21,7 +21,7 @@ _remove any comments in this markdown file that are italicized._
 | Outfit Store & Browse in Wardrobe | :green_circle: | 100% |
 | Style Boards | :green_circle: | 100% |
 | Getting the Weather Module | :green_circle: | 100% |
-| AI Weather Suggestions | :yellow_circle: | 50% |
+| AI Weather Suggestions | :green_circle: | 100% |
 | Outfit Scheduling | :green_circle: | 100% |
 | Cloud Hosting | :yellow_circle: | 85% |
 | CI/CD implementation with Github Actions | :yellow_circle: | 85% |
@@ -32,17 +32,9 @@ _remove any comments in this markdown file that are italicized._
 | Security Testing | :yellow_circle: | 50% |
 
 
-## Current Project Status: AMBER
-_give a high level assessment of the status of the project.  Assess the project as either GREEN: all is going as planned, AMBER: there are some concerns with the progress, or technical challenges, or RED: we feel that the project is in trouble.   Describe why you assessed the project the way you did._
-Having trouble getting the time module to work.  The API we were depending on is 
-not working as expected.   If we can solve that then we’ll be back on track
-
-
-
 ## Current Project Status: GREEN
 
-We are on track with the development of the tasks allocated for Sprint 4, and foresee that barring any big blockers, we should be able to complete the issues by the end of the Sprint. We predict that we will also have enough time to conduct thorough testing of the application and to do bug fixes as well. 
-
+We completed all issues/tasks that we allocated for this sprint. Overall, we have completed implementation of all main features for the application which we intended on developing this semester. We also had time to conduct testing, bug fixes, and incorporate UI/UX enhancements. 
 
 
 
@@ -53,8 +45,7 @@ The end of this sprint marks the completion of our project development for this 
 
 ## Individual Team Member Status:
 
-* **Amanda**: This week, I completed the AI Smart Shuffle feature using rule-based AI, after facing many issues with trying to implement Fashion AI API's free tier pre-defined clothing matching API. 
-Completed the outfit shuffling feature, allowing users to pin outfits to particular dates in the calendar--including configuration of backend to store the outfits pinned to each date in order to fetch them upon login. Also added UI/UX enhancements and additional functionality and filtering to increase the frontend features. Conducted usability testing by testing the application with multiple real human users, collecting their feedback for future evaluation and implementation. 
+* **Amanda**: This week, I completed the AI Smart Shuffle feature using rule-based AI, after facing many issues with trying to implement Fashion AI API's free tier pre-defined clothing matching API. Also completed the outfit shuffling feature, allowing users to pin outfits to particular dates in the calendar--including configuration of backend to store the outfits pinned to each date in order to fetch them upon user login restoration. Also added UI/UX enhancements and additional functionality and filtering to increase the frontend features. Conducted usability testing by testing the application with multiple real human users, collecting their feedback for future evaluation and implementation. 
 
 * **Siddharth**: 
 
@@ -72,10 +63,7 @@ Completed the outfit shuffling feature, allowing users to pin outfits to particu
 
 ## Team Project Decisions:
 
-_Include any decisions that were made which change the project vision, scope, requirements or architecture.  Also include rationale for decision_
-
 * Decided to develop the Smart Shuffle feature using rule-based AI. This decision was made as a result of issues implementing free tier versions of predefined APIs such as Fashion AI API. In the interest of time for project development, we decided to implement the feature using rule-based AI for smart outfit shuffling (this could be changed in potential future development). The technology stack has been updated accordingly. 
 
 ## Other Comments:
-_this is anything else to be raised for attention_
-No other comments
+For our cloud hosting via EAS, we were only able to create a build for Android due to strict requirement by Apple to have a paid Apple Developer Program account in order to create iOS builds (even for personal and small-scale use or testing purposes). 
