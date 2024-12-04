@@ -37,7 +37,7 @@ We completed all issues/tasks that we allocated for this sprint. Overall, we hav
 
 ## Team Goals for the upcoming week: 
 
-The end of this sprint marks the completion of our project development for this semester. Overall, we achieved development of all of our desired key features. In potential future development, our next steps would include ... additional features...additional testing...fix cloud hosting for iOS and CI/CD...
+The end of this sprint marks the completion of our project development for this semester. Overall, we achieved development of all of our desired key features. In potential future development, our next steps would include conducting additional testing, extending the cloud hosting into iOS with an Apple Developer Program Subscription, implementing additional features, and eventually launching the application live to the app store. 
 
 ## Individual Team Member Status:
 
