@@ -45,11 +45,11 @@ The end of this sprint marks the completion of our project development for this 
 
 * **Siddharth**: 
 
-* **Karthik**: Focused on completing cloud hosting alongside Harsha, ensuring proper configuration and resolving blockers related to the deployment process. Participated in bug fixes, addressing key issues affecting the app's stability and functionality. Conducted reliability testing to validate the system’s robustness under various conditions. Collaborated on performance testing to measure and optimize the application’s responsiveness and load times.
+* **Karthik**: Focused on completing cloud hosting alongside Harsha and Meghana, ensuring proper configuration and resolving blockers related to the deployment process. Participated in bug fixes, addressing key issues affecting the app's stability and functionality. Conducted reliability testing to validate the system’s robustness under various conditions. Collaborated on performance testing to measure and optimize the application’s responsiveness and load times.
 
-* **Meghana**: 
+* **Meghana**:  Focused on completing cloud hosting alongside Harsha and Karthik.Participated in bug fixes.Conducted reliability testing to validate the system’s robustness under various conditions. And finding a solution for last minute issues with git actions while building CI/CD pipeline.
 
-* **Harsha**: This week, I worked on finalizing the cloud hosting setup for the application using EAS for Android builds. Collaborated with Karthik to resolve issues in cloud hosting configurations and successfully deployed the app. Conducted extensive bug fixes, addressing compatibility issues and improving the overall reliability of the application. Additionally, I contributed to reliability and performance testing, ensuring the application met the expected performance benchmarks.
+* **Harsha**: This week, I worked on finalizing the cloud hosting setup for the application using EAS for Android builds. Collaborated with Karthik and Meghana to resolve issues in cloud hosting configurations and successfully deployed the app. Conducted extensive bug fixes, addressing compatibility issues and improving the overall reliability of the application. Additionally, I contributed to reliability and performance testing, ensuring the application met the expected performance benchmarks.
 
 
 ## Team activities:
