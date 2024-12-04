@@ -21,13 +21,13 @@
 | Getting the Weather Module | :green_circle: | 100% |
 | AI Weather Suggestions | :green_circle: | 100% |
 | Outfit Scheduling | :green_circle: | 100% |
-| Cloud Hosting | :yellow_circle: | 85% |
+| Cloud Hosting | :green_circle: | 100% |
 | CI/CD implementation with Github Actions | :yellow_circle: | 85% |
 | |  |  |
-| Performance Testing | :yellow_circle: | 50% |
-| Usability Testing | :yellow_circle: | 50% |
-| Reliability Testing | :yellow_circle: | 50% |
-| Security Testing | :yellow_circle: | 50% |
+| Performance Testing | :green_circle: | 100% |
+| Usability Testing | :green_circle: | 100% |
+| Reliability Testing | :green_circle: | 100% |
+| Security Testing | :green_circle: | 100% |
 
 
 ## Current Project Status: GREEN
