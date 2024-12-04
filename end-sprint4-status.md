@@ -1,7 +1,5 @@
 # Project Status Update
 
-_remove any comments in this markdown file that are italicized._
-
 ### End of Sprint 4
 ### Date:  12/4/2024
 ## Major Project Feature Summary:
@@ -37,11 +35,9 @@ _remove any comments in this markdown file that are italicized._
 We completed all issues/tasks that we allocated for this sprint. Overall, we have completed implementation of all main features for the application which we intended on developing this semester. We also had time to conduct testing, bug fixes, and incorporate UI/UX enhancements. 
 
 
-
 ## Team Goals for the upcoming week: 
-_describe the major goals that the team will focus on for the next week_
 
-The end of this sprint marks the completion of our project development for this semester. In potential future development, our next steps would include ... we achieved development of our key features...additional testing...fix cloud hosting and CI/CD...
+The end of this sprint marks the completion of our project development for this semester. Overall, we achieved development of all of our desired key features. In potential future development, our next steps would include ... additional features...additional testing...fix cloud hosting for iOS and CI/CD...
 
 ## Individual Team Member Status:
 
@@ -58,7 +54,9 @@ The end of this sprint marks the completion of our project development for this 
 
 ## Team activities:
 
-* Full team working session and meeting on Sprint 4 progress 11/19, All
+* Full team working session and meeting on Sprint 4 progress 11/26, All
+* Collaboration and connection about AI features of the application 11/29, Amanda & Siddharth
+* Full team working session to wrap up Sprint 4 12/3, All
 
 
 ## Team Project Decisions:
