@@ -43,7 +43,7 @@ The end of this sprint marks the completion of our project development for this 
 
 * **Amanda**: This week, I completed the AI Smart Shuffle feature using rule-based AI, after facing many issues with trying to implement Fashion AI API's free tier pre-defined clothing matching API. Also completed the outfit shuffling feature, allowing users to pin outfits to particular dates in the calendar--including configuration of backend to store the outfits pinned to each date in order to fetch them upon user login restoration. Also added UI/UX enhancements and additional functionality and filtering to increase the frontend features. Conducted usability testing by testing the application with multiple real human users, collecting their feedback for future evaluation and implementation. 
 
-* **Siddharth**: 
+* **Siddharth**: Worked on implementing AI part of the application. Additionally worked on generating quick responses from the ai and worked on bug fixes which included an echoing prompt, gibberish responses etc. 
 
 * **Karthik**: Focused on completing cloud hosting alongside Harsha and Meghana, ensuring proper configuration and resolving blockers related to the deployment process. Participated in bug fixes, addressing key issues affecting the app's stability and functionality. Conducted reliability testing to validate the system’s robustness under various conditions. Collaborated on performance testing to measure and optimize the application’s responsiveness and load times.
 
