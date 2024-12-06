@@ -20,7 +20,7 @@
 | AI Weather Suggestions | :green_circle: | 100% |
 | Outfit Scheduling | :green_circle: | 100% |
 | Cloud Hosting | :green_circle: | 100% |
-| CI/CD implementation with Github Actions | :yellow_circle: | 85% |
+| CI/CD implementation with Github Actions | :yellow_circle: | 95% |
 | |  |  |
 | Performance Testing | :green_circle: | 100% |
 | Usability Testing | :green_circle: | 100% |
