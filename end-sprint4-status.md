@@ -6,8 +6,6 @@
 
 **Major Project Feature % completed to date**
 
-**UPDATE table below according to everyone's progress** 
-
 | Feature | Status | Completion Percentage |
 | -- | -- | -- |
 | User Account Creation, Login / Signup | :green_circle: | 100% |
